@@ -1,0 +1,12 @@
+This page describes starting a new project. Some assumptions:
+- Kicad is already installed. Refer to the tutorials if you need help
+- A pre-existing Synthetos project (like this one!) is available to get some libraries from
+- Uses Github for source code repository
+
+## Setup Github Project
+This project was set up starting with an empty github repo then adding in the Kicad files and dirs. It's also possible to start with the Kicad project directory and make a repo from it.  
+- Create a new github repository. Get a Readme so you can clone it. Get the Kicad .gitignore
+- Clone the repo under a well-named directory. Cloning the repo make a new directory with the name of the Github repo
+
+## Start a Kicad Project
+- Open Kicad and Create a New Project under the github directory. Name the main Kicad file "projname".pro
