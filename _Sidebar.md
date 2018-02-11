@@ -1,7 +1,6 @@
-1. [ ] [Home](https://github.com/synthetos/gQuadratic/wiki)
+1. [ ] [Home](https://github.com/synthetos/LoadCellAmplifier/wiki)
 1. [ ] [Tutorials & Reference](Tutorials-and-Reference)
 1. [ ] [Library Management](Library-Management)
 1. [ ] [Schematics (eeschema)](Schematics-(eeschema))
 1. [ ] [Layout (pcbnew)](Layout-(pcbnew))
 1. [ ] [Project Outputs](Project-Outputs)
-1. [ ] [Mechanical Requirements](https://github.com/synthetos/gQuadratic/wiki/Mechanical-Requirements)
