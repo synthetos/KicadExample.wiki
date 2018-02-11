@@ -1,0 +1,64 @@
+## Schematic Steps
+- Collect / create components and footprints that you know you will need. See [Library Management](Library-Management)
+- Create schematic
+  - Always set the schematic grid to 0.050" to align with parts from the component library. Otherwise you are asking for trouble later.
+  - Place and connect components
+- Associate footprints to components
+  - Run CvPcb from icon to associate components to footprints
+    - **TIP:** Be sure all similar components use the exact same part Label, not just something equivalent, or they will be on different lines in the BOM.
+  - Run ERC on the schematic
+- Generate Netlist
+
+## General Discussion
+
+### Multi-Sheet Schematics
+Kicad does not natively support multi-sheet schematics. You need to work it manually. I found it best to build a flat schematic using the technique in the tutorial below.
+- https://www.youtube.com/watch?v=CPtcPdFY_vY  - Flat - This is the way to go, IMO
+- https://www.youtube.com/watch?v=XD_PaSrLKBk  - Hierarchical Schematic (for reference)
+
+Key points from the Flat Schematic Tutorial
+- Create the schematic master sheet first, and pay careful attention to the order in which you create the child sheets. They will be numbered internally in this order, and the refdes annotation will execute in this order. It is very difficult to change the annotation numbering later (short of editing the project file directly).
+- Name the files so they group nicely, like gQuadratic-power.sch
+- Use global labels to define signals that span sheets (not hierarchical labels)
+- When all the pages are placed you can use the Page Settings menu item to propagate names and dates to all pages
+
+_When I used hierarchical schematics the pins connected using Hierarchical Labels were not showing up in my rats nests. This makes using hierarchical sheets almost worthless, as you don't know which components belong on which sheets. This is why the project has 2 motor sheets instead of a single shared hierarchical sheet._
+
+### Refdes Optimization, Annotations and Re-Annotations
+It's impossible. Other than laying out the sheets in some logical order you have very little control over what components receive what refdes. Component numbering is executed by page order and position on each page during the first annotation or any Reset of annotations. This calls for careful positioning of sub-circuits on a page if you want the refdes's to be half way rational. Diptrace is much better in this regard.
+
+Be careful if you reset your annotation if you have already generated a PCB! The layout can get screwed up. Some observations:
+- When re-annotating in eeschema:
+  - `Use the entire schematic`
+  - `Reset existing annotation`
+  - `Sort components by X position`
+  - `Use first free number in schematic` 
+- When importing the netlist be sure to import by Timestamp if you have re-annotated, not by Component (which is the default). It's also helpful to Change Footprint, and Delete Extra Footprints. **WARNING: If you have added static vias according to the method on the Layout page do NOT Delete Extra Footprints or you will lose all the vias.**
+- Some copper areas might become un-attached to a net that is described as a component/pad. This can be avoided by Labeling the net instead of letting it be defined by the refdes number.
+- It's a good idea to run DRC on the PCB after importing a re-annotated netlist.
+- My convention for DNI (do-not-install) parts is to put DNI in the part value, e.g. '0.01uF DNI' so that these end up as a different line item when the BOM is generated.
+
+### Test Points
+I have not seen a good way to do test points natively, so I made Test_Point components in _Connector.lib and footprints in _connector.pretty (derived from the measurement point footprints). 
+- "TT" parts are defined as top-side test points, and "TB" as bottom side, since I often put test points for the same signal on both layers. This makes the refdes numbering a bit more sane. It also allows the bottom-side footprint to put the part on the bottom by default, saving a layout step. 
+- The top and bottom footprints have the REF** invisible and the Value mapped to the top and bottom silk, respectively. This way you can label the test point in the schematic and have that label appear on the board silks. It also makes these labels persistent through annotation resets - which they are not if you simply rename the TT and TB references manually on the PCB layout.
+- When placing test points in the schematic and setting the Value to the silk you want you must uncheck the Invisible box for some reason. I'm not sure why this doesn't just get set by the properties in the component itself. 
+- When making test point footprints remember to disable solder paste mask (F.Paste or B.Paste) or these will get solder. Leave the F.Mask and B.Mask settings alone (default) so the part gets a hole in the solder mask.
+
+### Tips
+- I like to set page sizes to B (11" x 17") in Page Settings
+- Within a page it's easy to copy a block to duplicate a circuit. This does not work across pages, nor does copy and paste. You can I duplicate pages by deleting the old target file and making a copy of the source file with the target name - e.g. copy gQuadratic-Motor1.sch to gQuadratic-Motor2.sch. This is best done before annotation. If done after the new page will need to be re-annotated (or the entire schematic).
+- Make sure Values are consistent so the BOM is sane. use consistent labels or parts will create multiple BOM lines: 
+  - Don't mix **uF** and **uf** or parts won't group
+  - Don't mix spaces, e.g. 0.1uF and 0.1 uF
+  - Don't label some caps 10uF 6.3v and some just 10uF. Pick one
+  - Label resistance values with a suffix, e.g. 10K or 150R. Don't forget the R
+
+## Starting a New Schematic from parts of an Old One
+There is no way to copy and paste in Kicad 4.0. So the best I've found is to copy a page from the source project into the target page of the new project
+- Move the existing page out of the way (don't worry about the .bak file)
+- Copy the source page into the directory and rename to the target page
+- Open the page
+- Reset the annotation by using `Annotate schematic components`
+  - `Use Entire Schematic` 
+  - `Reset Existing Annotation`
