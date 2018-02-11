@@ -17,10 +17,12 @@ Kicad does not natively support multi-sheet schematics. You need to work it manu
 - https://www.youtube.com/watch?v=XD_PaSrLKBk  - Hierarchical Schematic (for reference)
 
 Key points from the Flat Schematic Tutorial
-- Create the schematic master sheet first, and pay careful attention to the order in which you create the child sheets. They will be numbered internally in this order, and the refdes annotation will execute in this order. It is very difficult to change the annotation numbering later (short of editing the project file directly).
-- Think through how many sheets you will need and all them in the sequence you want the refdes annotation to execute. You can add an delete sheets later, but they will alsways sequence in time-order. Name the sheets clearly by function, e.g. Power, Main, Inputs, Motor1, and name the files so they group nicely, like LoadCell-power.sch, LoadCell-main.sch...
-- Use global labels to define signals that span sheets (not hierarchical labels)
-- When all the pages are placed you can use the Page Settings menu item to propagate names and dates to all pages
+- The sheet that opens with a new schematic will become the master sheet on which all the other sheets (child sheets) will reside.  
+- Create the child sheets. 
+  - Think through how many sheets you will need and the sequence you want the refdes annotation to execute. They will be numbered internally in this order (by timestamp), and the refdes annotation will execute in this order. You can add an delete sheets later, but they will sequence in time-order. 
+  - Name the sheets clearly by function, e.g. Power, Main, Inputs, Motor1, and name the files so they group nicely, like LoadCell-power.sch, LoadCell-main.sch...
+- Use global labels to define signals that span sheets (do not use hierarchical labels)
+- When all the pages are placed you can use the Page Settings menu item from the Master sheet to propagate names and dates to all the child sheets
 
 _When I used hierarchical schematics the pins connected using Hierarchical Labels were not showing up in my rats nests. This makes using hierarchical sheets almost worthless, as you don't know which components belong on which sheets. This is why the project has 2 motor sheets instead of a single shared hierarchical sheet._
 
