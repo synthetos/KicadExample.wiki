@@ -7,24 +7,24 @@ It's best to watch these video tutorials from the [Getting To Blinky 4.0](https:
 
 ## My Q&D Library Management Scheme
 In short it consists of:
-- Rely on github for revision management. Make a repo for each project
-- Create 3 component libs and 3 corresponding footprint libs (even this may be overkill)
-  - Active
-  - Passive (which includes all varieties of diodes, as well)
-  - Connector
-- Create these at the project level with a single underscore in a `ProjectLibrary` subdirectory:
+- Create 3 component libs and 3 corresponding footprint libs.
+  - _Active
+  - _Passive (which includes all varieties of diodes, as well)
+  - _Connector
+- Create these at the project level (i.e. not global) in the `ProjectLibrary` subdirectory:
   - `ProjectLibrary/_Active.lib`
   - `ProjectLibrary/_Passive.lib`
   - `ProjectLibrary/_Connector.lib`
   - `ProjectLibrary/_Active.pretty/`
   - `ProjectLibrary/_Passive.pretty/`
   - `ProjectLibrary/_Connector.pretty/`
-- At the end of the project generate a footprint archive. `_Archive.pretty`
+- Rely on the project's github repo for revision management for the project as well as it's libraries. This way each project has completely self-contained libraries with no external dependencies or risks of things changing outside the project.
+- At the end of the project you can optionally generate a footprint archive. `_Archive.pretty`
 
-Note: I used to also create global libs with double underscore in some other directory. I've abandoned this, however for a couple of reasons. 
-- It's not clear where these would be maintained, and I don't want to deal with another repo or worse yet a git submodule.
-- My parts go through different revisions for different Kicad projects, and it's not always a good idea to "update" older projects.
-- It's easy enough to import parts from the Kicad libraries or other projects when you need them, and I often find I'm modifying the components or footprints.
+Note: I used to also create global libs with double underscore in some other directory. I've abandoned this, however for a few reasons: 
+- It's not clear where these should be maintained to make them sharable, and I don't want to deal with another repo or worse yet a git submodule.
+- My project parts often go through different revisions so it's not a good idea to "update" older projects with new revisions.
+- It's easy enough to import parts from the Kicad libraries or other projects when you need them.
 
 
 ## Steps
