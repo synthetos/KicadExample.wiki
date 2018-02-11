@@ -16,5 +16,5 @@ This project was set up starting with a new (empty) github repo then adding in t
   - Think this through carefully beforehand, as it's painful to change later. Refer to this [section](Schematics-(eeschema)#multi-sheet-schematics) for guidance. 
   - Place a hierarchical sheet even if you think there will only be one sheet in the schematic. You might be wrong, and it makes things easier in any event.
 - Copy component and footprint libraries from a previous project. Follow instructions [here](Library-Management#starting-a-new-project-with-libs-from-a-previous-project).
-- See this if you want to [start a new project using parts of an old project](Schematics-(eeschema)#starting-a-new-schematic-from-parts-of-an-old-one)
+- See this if you want to [start a new project using parts of an old schematic](Schematics-(eeschema)#starting-a-new-schematic-from-parts-of-an-old-one)
 - [Start a new layout](Layout-(pcbnew)#starting-a-new-layout) using PCBnew
