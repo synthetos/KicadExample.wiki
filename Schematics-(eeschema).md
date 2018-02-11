@@ -19,7 +19,7 @@ Kicad does not natively support multi-sheet schematics. You need to work it manu
 Key points from the Flat Schematic Tutorial
 - The sheet that opens with a new schematic will become the master sheet on which all the other sheets (child sheets) will reside.  
 - Create the child sheets. 
-  - Think through how many sheets you will need and the sequence you want the refdes annotation to execute. They will be numbered internally in this order (by timestamp), and the refdes annotation will execute in this order. You can add an delete sheets later, but they will sequence in time-order. 
+  - Think through how many sheets you will need and the sequence you want the refdes annotation to execute. They will be numbered internally in this order (by timestamp), and the refdes annotation will execute in this order. You can add and delete sheets later, but they will sequence in time-order regardless of how you arrange them on the master sheet.
   - Name the sheets clearly by function, e.g. Power, Main, Inputs, Motor1, and name the files so they group nicely, like LoadCell-power.sch, LoadCell-main.sch...
 - Use global labels to define signals that span sheets (do not use hierarchical labels)
 - When all the pages are placed you can use the Page Settings menu item from the Master sheet to propagate names and dates to all the child sheets
