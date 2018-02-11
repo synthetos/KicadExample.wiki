@@ -8,6 +8,8 @@ This project was set up starting with an empty github repo then adding in the Ki
 - Create a new github repository. Get a Readme so you can clone it. Get the Kicad .gitignore
 - Clone the repo under a well-named directory. Cloning the repo make a new directory with the name of the Github repo
 
-## Start a Kicad Project
+## Start a Kicad Project and Initial Schematic
 - Open Kicad and Create a New Project under the github directory. 
 - Name the Untitled.pro file to your project name. When asked, do not make a new directory - ignore that warning.
+- Open the schematic (.sch) file
+- Place one or more sheets into the master sheet. Refer to this for guidance. Do this even if you think there will only be one sheet in the schematic.
