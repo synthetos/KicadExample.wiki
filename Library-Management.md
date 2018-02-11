@@ -74,7 +74,7 @@ Create a new component from an existing component in a different library
 - Install Component Libraries
   - From Eeschama Open /Tools/Library Editor
   - In `Component library Files` add _Active.lib, then _Passive.lib, then _Connector.lib
-  - If you have global libraries it's a good idea at this point to register the global component libs
+  - If you have global libraries it's a good idea to also register the global component libs at this point 
 - Install Footprint Libraries
   - From Eeschema (or elsewhere) Open Footprint Editor
   - Open Preferences/Footprint Libraries Manager
