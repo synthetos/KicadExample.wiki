@@ -1,4 +1,4 @@
-### Layout Steps
+### Starting a New Layout
 - Open layout (PCBnew)
 - Create a board outline and origins for output files (this example assumes (0,0) is lower left corner of board)
   - Set grid to 0.100 (maximum)
