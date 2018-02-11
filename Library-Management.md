@@ -19,10 +19,13 @@ In short it consists of:
   - `ProjectLibrary/_Active.pretty/`
   - `ProjectLibrary/_Passive.pretty/`
   - `ProjectLibrary/_Connector.pretty/`
-- May also create a global libs with double underscore in some other directory, like your Kicad root, e.g.
-  - `Kicad/Library/__Active.lib`
-  - ...
 - At the end of the project generate a footprint archive. `_Archive.pretty`
+
+Note: I used to also create global libs with double underscore in some other directory. I've abandoned this, however for a couple of reasons. 
+- It's not clear where these would be maintained, and I don't want to deal with another repo or worse yet a git submodule.
+- My parts go through different revisions for different Kicad projects, and it's not always a good idea to "update" older projects.
+- It's easy enough to import parts from the Kicad libraries or other projects when you need them, and I often find I'm modifying the components or footprints.
+
 
 ## Steps
 
