@@ -1,0 +1,99 @@
+Kicad 4 library management is challenging (general consensus). The component and footprint libs are reasonably well organized but are fetched directly from Github, meaning that there is no guarantee that will not change on you at some later time. So it's important to manage your own libraries, or at least archive what you used in a project.
+
+It's best to watch these video tutorials from the [Getting To Blinky 4.0](https://www.youtube.com/playlist?list=PLy2022BX6Eso532xqrUxDT1u2p4VVsg-q) series first:
+- [Creating Schematic Symbols (#2)](https://www.youtube.com/watch?v=EJJXThcSyKo&list=PLy2022BX6Eso532xqrUxDT1u2p4VVsg-q&index=2)
+- [Library Setup and Part Association (#4)](https://www.youtube.com/watch?v=qD9DvoVZpkk&list=PLy2022BX6Eso532xqrUxDT1u2p4VVsg-q&index=4)
+- [Creating a new Library and Footprint (#5)](https://www.youtube.com/watch?v=4HXUqu0HlHM&list=PLy2022BX6Eso532xqrUxDT1u2p4VVsg-q&index=5)
+
+## My Q&D Library Management Scheme
+In short it consists of:
+- Rely on github for revision management. Make a repo for each project
+- Create 3 component libs and 3 corresponding footprint libs (even this may be overkill)
+  - Active
+  - Passive (which includes all varieties of diodes, as well)
+  - Connector
+- Create these at the project level with a single underscore in a `ProjectLibrary` subdirectory:
+  - `ProjectLibrary/_Active.lib`
+  - `ProjectLibrary/_Passive.lib`
+  - `ProjectLibrary/_Connector.lib`
+  - `ProjectLibrary/_Active.pretty/`
+  - `ProjectLibrary/_Passive.pretty/`
+  - `ProjectLibrary/_Connector.pretty/`
+- May also create a global libs with double underscore in some other directory, like your Kicad root, e.g.
+  - `Kicad/Library/__Active.lib`
+  - ...
+- At the end of the project generate a footprint archive. `_Archive.pretty`
+
+## Steps
+
+### Setup Libraries
+- Setup libraries and footprints if not already in existence
+  - Create new footprint library (or use existing lib)
+  - Add new library to libraries (global)
+    - Preferences / Footprint Libraries Manager
+    - Preferences / Footprint Libraries Wizard
+  - Select active library (leftmost book icon)
+  - Create footprint(s) and save them
+
+### Create Component 
+Create a new component from an existing component in a different library
+- Open library editor (book with pencil), or from launcher
+- Open the existing library as the active library and locate the component to start from
+- Switch active library to the target library (or create a new one)
+- Click "Create New Component from the Current One"
+- Edit and save
+  - **IMPORTANT** When placing pins in a component use 0.050 grid. Most parts are laid out this way (and all mine are, or should be). Otherwise you might not be able to wire them up once you place the component onto the schematic - since the grids may not align. It's also important to set the schematic grid tom 0.050 as well, so the parts fit. 
+- If you created a new library you must register the library – Preferences / Component Libraries
+
+### Create / Copy Footprint
+- Creating a new footprint from an existing footprint in some other library. There is no easy way to do this I have found. This works reasonably well
+  - Open footprint browser and find a starting footprint. Remember the lib and the part name
+  - Open the source library as the active library
+  - Use “Load Footprint From Library”, “List All” and find that same footprint
+  - Change the active library from the source library to your target library.
+  - Edit Properties of the footprint for your name and other relevant info
+    - You may need to change (edit) the name of the component, or placing it in the schematic will find the original (unmodified, wrong) component in the parent library due to the search path finding the original library first
+  - Save the footprint to your library
+  - Now change it and keep saving.
+    - **IMPORTANT** When placing pins in a component use 0.050 grid or you might not be able to wire them up once you place the component onto the schematic (if the grids don’t align).
+
+### Archive Footprints
+- Be sure `/ProjectLibrary/_Archive` does not exist or you may have a write error
+- Invoke `File/Archive Footprints`  
+  - Select `Create Library and Archive Footprints`
+  - Browse to `ProjectLibrary`
+  - Name `Library Folder` `_Archive`
+  - Hit `OK`
+
+## Starting a New Project with Libs from a Previous Project 
+- Create or copy /ProjectLibrary directory under the main directory
+  - Copy in entire ProjectLibrary from project you want to copy
+- Install Component Libraries
+  - From Eeschama Open /Tools/Library Editor
+  - In `Component library Files` add _Active.lib, then _Passive.lib, then _Connector.lib
+  - It's also a good idea at this point to register your global component libs
+- Install Footprint Libraries
+  - From Eeschema (or elsewhere) Open Footprint Editor
+  - Open Preferences/Footprint Libraries Manager
+  - Select Project Specific Libraries
+  - Select Append With Wizard
+    - Navigate to the footprint libraries (.pretty) in the ProjectLibrary directory
+    - Select all (including the _Archive lib if it exists)
+    - Select for local project only (not global)
+  - It's also a good idea at this point to register your global footprint libs
+
+
+## Moving Parts Between Projects
+I found the easiest way to do this is to use the global libs as an exchange. Publish a component or footprint into the global from one project, then pick it up and either use it directly from the global lib, or pull it into the local lib. If you pull, you need to change something - anything - or it will not allow you to save the component. Also, this means both projects need to have the global libraries registered.
+
+## SnapEDA - Lots of Useful Parts and Footprints
+https://www.snapeda.com/home/
+
+To Import
+1. Download the .mod file into your own library landing area (that won;t get clobbered by a Kicad update)
+2. Go to PcbNew and open the footprint editor. Open the library into which you want to import the new footprint
+3. From menu: File / Load Footprint / Import Footprint from File
+4. Select the .mod file your just downloaded.
+5. Save the footprint to that library
+
+https://www.reddit.com/r/KiCad/comments/2em0ub/is_there_a_way_to_convert_the_mod_files_to_pretty/
