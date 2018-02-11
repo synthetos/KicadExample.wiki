@@ -1,0 +1,77 @@
+## Generating Outputs and Finishing Up
+Some useful tutorials:
+- Generating Gerbers and Drill File https://www.youtube.com/watch?v=4PnY2IUQ2Tg
+- Generating a BOM https://contextualelectronics.com/learning/generating-bills-of-material-in-kicad-4-0/
+
+### Checklist
+- [ ] Make sure the layout has copper planes filled (B)
+- [ ] Run DRC one last time
+- [ ] Check for 3 unobstructed top-side fiducials
+- [ ] Check Layer Alignment target and Drill / Place file targets correctly located (lower left zero)
+- [ ] Do you have all the [test points](Schematics-(eeschema)#test-points) you need?
+- [ ] Do you like all your silks?
+- [ ] Board number and revision level silk is correct
+- [ ] Graphics are in place
+- [ ] Update /File/Page Settings with current date and confirm it's the correct revision (do this for both the schematics and the layout files) 
+- [ ] Close and save all files (schematic, layout, any of the editors or helpers)
+- [ ] Github work area is clean and committed (do a commit if necessary)
+- [ ] Re-open the schematic and layout files to continue
+
+### PDF files
+- Print the schematic as a PDF and name the file with the appropriate revision. You may need to set that page size from A4 to US letter.
+- Print the layout file as a PDF. Considerations:
+  - Print all copper layers, past, silk, mask and edge
+  - Optionally increase scale. 1.4 is good for a 4.25" board, 2.0 if smaller
+  - Other options
+    - Default pen size 0.001"
+    - Real drill
+    - Single Page
+  - Page Options - US Letter, Format for any printer
+- Print a 'top' file with just the front copper and front silk using 'Single Page'
+
+
+### Gerbers and Drill File
+These are placed in the `ProjectOutputs` directory (my convention)
+
+To generate Gerbers and Drill File:
+- Make sure the layout has copper planes filled (B)
+- In Dimensions/Pad Mask Clearance set the following values
+  - Solder mask clearance 0.003 inches
+  - Solder mask min width 0.001 inches
+  - Solder paste clearance -0.001 inches
+- Use the `File/Plot` menu item to export gerbers. 
+- Select layers - these may be set correctly by default:
+  - Copper layers `.Cu` (4x)
+  - Paste layers `.Paste` (2x)
+  - Silk layers `.SilkS` (2x)
+  - Mask layers `.Mask` (2x)
+  - Edge.Cuts `Edge.Cuts` (1x)
+- Options - most are off, set as:
+  - Plot Footprint References - OFF
+  - Plot Footprint Values - ON (to capture test point values)
+  - Exclude PCB edge layer from other layers - ON
+- Generate and review outputs
+  - Browse to `ProjectOutputs` directory in top of dialog box
+  - Hit `Plot`
+- Generate Drill file
+  - Hit `Generate Drill File` (or alternately `Open File / Fabrication Outputs / Drill File` from the main tab bar)
+  - Default options should be OK - But suppress leading zeroes
+  - Hit Drill File
+- Use Gerber Viewer in project window to review (the one with the magnifying glass)
+
+### BOM and PNP
+- BOM
+  - Select `File/Fabrication Outputs/BOM`
+  - Navigate to `ProjectOutputs`
+  - Use the default name (e.g. `gQuadratic.csv`) so it can be used as input to the Python script
+  - Hit `SAVE`
+  - Notes
+     - If you use the raw Kicad BOM output, `filename.csv` actually uses semicolons as delimiters, so it must be IMPORTed into Excel as a text file.
+     - This was such a pain that I wrote gQuadratic-BOM-cleaner.py to pre-process the BOM for import to Excel. (look in ProjectOutputs - it requires Python 3). The cooked output can be opened in Excel as a CSV, and the component refdes's have all been sorted properly (a major pain otherwise). _(See similar file for gQuintic or other projects)_
+     - Note that some identical components may end up on different BOM lines if the Values had any differences. For example, C4 and C14 (0402 0.01**uF**) is a different BOM line than C5, C9, C36, C41, 0402 0.01**uf** caps.
+     - Note that refdes lists in the Kicad raw output are not sorted. You may want to do this yourself. 
+- PNP file
+  - Select `File/Fabrication Outputs`
+  - Select `Footprint Position (.pos) File`
+  - Hit `OK`. It will silently create a gQuadratic-top.pos file
+  - Hit `Cancel` to exit
