@@ -82,9 +82,10 @@ Create a new component from an existing component in a different library
   - Select Project Specific Libraries
   - Select Append With Wizard
     - Navigate to the footprint libraries (.pretty) in the ProjectLibrary directory
-    - Select all (including the _Archive lib if it exists)
+    - Multi-Select all four libs (including the _Archive lib if it exists)
     - Select for local project only (not global)
   - It's also a good idea at this point to register your global footprint libs
+  - Close the footprint editor
 
 
 ## Moving Parts Between Projects
