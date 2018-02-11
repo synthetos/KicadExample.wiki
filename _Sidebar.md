@@ -1,5 +1,6 @@
 1. [ ] [Home](https://github.com/synthetos/LoadCellAmplifier/wiki)
 1. [ ] [Tutorials & Reference](Tutorials-and-Reference)
+1. [ ] [Starting A New Project](New-Project)
 1. [ ] [Library Management](Library-Management)
 1. [ ] [Schematics (eeschema)](Schematics-(eeschema))
 1. [ ] [Layout (pcbnew)](Layout-(pcbnew))
