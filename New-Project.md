@@ -11,8 +11,8 @@ This project was set up starting with a new (empty) github repo then adding in t
 ## Start a Kicad Project & Populate Initial Libraries and Schematic
 - Open Kicad and Create a New Project under the github directory. 
 - Name the Untitled.pro file to your project name. When asked, do NOT make a new directory - ignore that warning
-- Copy component and footprint libraries from a previous project. Follow instructions [here](Library-Management#starting-a-new-project-with-libs-from-a-previous-project).
-- Start a [new schematic]()
+- Start by [copying component and footprint libraries from a previous project](Library-Management#starting-a-new-project-with-libs-from-a-previous-project).
+- Start a [new schematic](Schematics-(eeschema)#starting-a-new-schematic)
 - https://github.com/synthetos/LoadCellAmplifier/wiki/Library-Management#starting-a-new-project-with-libs-from-a-previous-project
 
 - Open the schematic (.sch) file
