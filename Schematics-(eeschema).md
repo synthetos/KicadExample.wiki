@@ -1,6 +1,6 @@
 ## Starting a New Schematic
 - Collect / create components and footprints that you know you will need. See [Library Management](Library-Management)
-- Create schematic. We are going to make a flat multi-sheet schematic.
+- Create schematic. We are going to make a [flat multi-sheet schematic](#multi-sheet-schematics).
   - Open the schematic (.sch) file created when the project was created
   - Place one or more sheets into the master sheet using the Place / Hierarchical Sheet command. Name the sheets and filenames something literal, like Main, or Power, etc. 
   - Think this through carefully beforehand, as it's painful to change later. Refer to this [section](Schematics-(eeschema)#multi-sheet-schematics) for guidance. 
