@@ -1,20 +1,20 @@
 ## Starting a New Schematic
 We are going to make a flat multi-sheet schematic, even if there is only one sheet. Think through your pages carefully beforehand, as it's painful to change later. Refer to this [section](#multi-sheet-schematics) for guidance.
-- Collect / create components and footprints that you know you will need. See [Library Management](Library-Management)
-- Create schematic  
+- If you have not already, register / create component and footprint libraries. See [Library Management](Library-Management#starting-a-new-project-with-libs-from-a-previous-project)
+- Create a new schematic
   - Open the schematic (.sch) file generated when the project was created
-  - Place one or more sheets into the master sheet using the Place / Hierarchical Sheet command and drawing a box for each sheet. Name the sheets and filenames something literal and functional, like Main, or Power, etc. 
+  - Place one or more sheets into the master sheet using the Place / Hierarchical Sheet command and drawing a box for each sheet. Name the sheets and filenames something literal and functional, like Main, or Power, Motor1, etc. 
    - Place a hierarchical sheet even if you think there will only be one sheet in the schematic. You might be wrong, and it makes things easier in any event.
   - Set the schematic grid to 0.050" to align with parts from the component library. Otherwise you are asking for trouble later as parts won't connect to wires.
-- Copy component and footprint libraries from a previous project. Follow instructions [here](Library-Management#starting-a-new-project-with-libs-from-a-previous-project). 
 - See this if you want to [start a new project using parts of an old schematic](#importing-schematics-from-a-previous-project)
-- Place and connect components
-- Associate footprints to components
-  - Run CvPcb from icon to associate components to footprints
+- Design the schematic
+  - Place and connect components
+  - Associate footprints to components
+    - Run CvPcb from icon to associate components to footprints
     - **TIP:** Be sure all similar components use the exact same part Label, not just something equivalent, or they will be on different lines in the BOM.
   - Run ERC on the schematic
-- Generate Netlist
-- Now you are ready for creating the layout
+  - Generate the Netlist
+  - Now you are ready for creating the layout
 
 ### Importing Schematics from a Previous Project
 There is no way to copy and paste in Kicad 4.0. So the best I've found is to copy a page from the source project into the target page of the new project. This is one reason to use flat multi-sheet structures.
