@@ -11,7 +11,7 @@ We are going to make a flat multi-sheet schematic, even if there is only one she
   - Place and connect components
   - Associate footprints to components
     - Run CvPcb from icon to associate components to footprints
-    - **TIP:** Be sure all similar components use the exact same part Label, not just something equivalent, or they will be on different lines in the BOM.
+    - **TIP:** Be sure all similar components use the exact same part Label, not just something equivalent, or they will be on different lines in the BOM. For example, resistors 10K and 10 Kohm will show up as 2 different line items.
   - Run ERC on the schematic
   - Generate the Netlist
   - Now you are ready for creating the layout
