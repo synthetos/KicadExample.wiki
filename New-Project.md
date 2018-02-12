@@ -6,7 +6,7 @@ This page describes starting a new project. Some assumptions:
 ## Setup Github Project
 This project was set up starting with a new (empty) github repo then adding in the Kicad files and dirs. It's also possible to start with the Kicad project directory and make a repo from it.  
 - Create a new github repository. Get a Readme so you can clone it. Also get the Kicad .gitignore, which you may need to edit later to not ignore project outputs and data sheets.
-- Clone the repo to your local disk under a Projects or some other well-named directory. Cloning the repo make a new directory with the name of the Github repo - in this example `LoadCellAmplifier`
+- Clone the repo to your local disk under a Projects or some other well-named directory. Clone the repo make a new directory with the name of the Github repo - in this example `LoadCellAmplifier`
 
 ## Start a Kicad Project & Populate Initial Libraries and Schematic
 - Open Kicad and Create a New Project under the github directory. 
