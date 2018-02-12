@@ -1,6 +1,6 @@
 ## Starting a New Schematic
 We are going to make a flat multi-sheet schematic, even if there is only one sheet. Think through your pages carefully beforehand, as it's painful to change later. Refer to this [section](#multi-sheet-schematics) for guidance.
-- If you have not already, [register / create component and footprint libraries](Library-Management#starting-a-new-project-with-libs-from-a-previous-project).
+- If you have not already, [import / create component and footprint libraries](Library-Management#starting-a-new-project-with-libs-from-a-previous-project).
 - Create a new schematic
   - Open the schematic (.sch) file generated when the project was created
   - Place one or more sheets into the master sheet using the Place / Hierarchical Sheet command and drawing a box for each sheet. Name the sheets and filenames something literal and functional, like Main, or Power, Motor1, etc. 
