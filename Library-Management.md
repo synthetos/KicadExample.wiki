@@ -70,7 +70,9 @@ Create a new component from an existing component in a different library
 
 ## Starting a New Project with Libs from a Previous Project 
 - Create or copy /ProjectLibrary directory under the main directory
-  - Copy in entire ProjectLibrary from project you want to copy
+  - The directory will look something like this: `YourProject/ProjectLibrary`
+  - Copy in the entire ProjectLibrary directory from the project you want to import
+- Open the .sch file to get better access to the library tools (in eeschema)
 - Install Component Libraries
   - From Eeschama Open /Tools/Library Editor
   - In `Component library Files` add _Active.lib, then _Passive.lib, then _Connector.lib
