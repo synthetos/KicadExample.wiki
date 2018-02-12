@@ -1,4 +1,4 @@
-## Schematic Steps
+## Starting a New Schematic
 - Collect / create components and footprints that you know you will need. See [Library Management](Library-Management)
 - Create schematic
   - Always set the schematic grid to 0.050" to align with parts from the component library. Otherwise you are asking for trouble later.
