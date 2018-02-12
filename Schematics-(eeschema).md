@@ -1,5 +1,5 @@
 ## Starting a New Schematic
-We are going to make a flat multi-sheet schematic, even if there is only one sheet. Think your pages through carefully beforehand, as it's painful to change later. Refer to this [section](#multi-sheet-schematics) for guidance.
+We are going to make a flat multi-sheet schematic, even if there is only one sheet. Think through your pages carefully beforehand, as it's painful to change later. Refer to this [section](#multi-sheet-schematics) for guidance.
 - Collect / create components and footprints that you know you will need. See [Library Management](Library-Management)
 - Create schematic  
   - Open the schematic (.sch) file generated when the project was created
