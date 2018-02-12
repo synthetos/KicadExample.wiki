@@ -15,6 +15,15 @@ We are going to make a flat multi-sheet schematic, even if there is only one she
 - Generate Netlist
 - Now you are ready for creating the layout
 
+### Importing Schematics from a Previous Project
+There is no way to copy and paste in Kicad 4.0. So the best I've found is to copy a page from the source project into the target page of the new project. This is one reason to use flat multi-sheet structures.
+- Move the existing page out of the way by hiding it or renaming it (don't worry about the .bak file)
+- Copy the source page from the previous project into the directory and rename to the target page
+- Open the page
+- Reset the annotation by using `Annotate schematic components`
+  - `Use Entire Schematic` 
+  - `Reset Existing Annotation`
+
 ## General Discussion
 
 ### Multi-Sheet Schematics
@@ -61,12 +70,3 @@ I have not seen a good way to do test points natively, so I made Test_Point comp
   - Don't mix spaces, e.g. 0.1uF and 0.1 uF
   - Don't label some caps 10uF 6.3v and some just 10uF. Pick one
   - Label resistance values with a suffix, e.g. 10K or 150R. Don't forget the R
-
-## Starting a New Schematic from parts of an Old One
-There is no way to copy and paste in Kicad 4.0. So the best I've found is to copy a page from the source project into the target page of the new project
-- Move the existing page out of the way (don't worry about the .bak file)
-- Copy the source page into the directory and rename to the target page
-- Open the page
-- Reset the annotation by using `Annotate schematic components`
-  - `Use Entire Schematic` 
-  - `Reset Existing Annotation`
