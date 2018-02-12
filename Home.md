@@ -6,7 +6,7 @@ This wiki records things I figured out as I learned Kicad. It's meant as a tutor
 - The OpenGL canvas is best for routing as it does constraint routing (Default does not). 
   - The Default Canvas shows component spacing tolerances, so it's good for placing components
   - Cairo crashes my machine so I don't use it.
-- If you are new to Kicad I'd recommend watching the [Tutorials](Tutorials-and-Reference) listed, then going through the [Starting a New Project]() page.
+- If you are new to Kicad I'd recommend watching the [Tutorials](Tutorials-and-Reference) listed, then going through the [Starting a New Project](New-Project) page.
 
 ### Some Warnings and Gotchas
 - Annotations: **Be very careful if you reset your annotation** if you have already generated a PCB! It can get royally screwed up. When importing the netlist be sure to import by timestamp if you have re-annotated, not refdes (which is the default). Also, you want to Delete Extra Footprints or you may end up with extra parts with the same refdes.
