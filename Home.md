@@ -7,7 +7,7 @@ This wiki records things I figured out as I learned Kicad. It's meant as a tutor
   - The Default Canvas shows component spacing tolerances, so it's good for placing components
   - Cairo crashes my machine so I don't use it.
 
-## Warnings
+### Some Warnings and Gotchas
 - Annotations: Be very careful if you reset your annotation if you have already generated a PCB! It can get royally screwed up. When importing the netlist be sure to import by timestamp if you have re-annotated, not refdes (which is the default). Also, you want to Delete Extra Footprints or you may end up with extra parts with the same refdes.
 - When placing pins in a component use 0.050 grid or you might not be able to wire them up once you place the component onto the schematic (if the grids don’t align).
 - Kicad does odd things on occasion, so be sure you save often. Things I have seen:
@@ -16,5 +16,5 @@ This wiki records things I figured out as I learned Kicad. It's meant as a tutor
   - The grouping box goes crazy and jumps to a random part of he screen. Restart to fix.
 - Things that don't work, or work inconsistently. This could be operator error as I may be in the wrong mode.
   - `W` does not change track width
-- Multi-screen operation. If you spread out the windows across multiple screens, then revert to a single screen Kicad will not "collect" the windows back onto the single screen.
+- Window Management for multi-screen operation. If you spread out the windows across multiple screens, then revert to a single screen Kicad will not "collect" the windows back onto the single screen.
 
