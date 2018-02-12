@@ -1,6 +1,14 @@
 ## Starting a New Schematic
 - Collect / create components and footprints that you know you will need. See [Library Management](Library-Management)
-- Create schematic
+- Create schematic. We are going to make a flat multi-sheet schematic.
+  - Open the schematic (.sch) file created when the project was created
+  - Place one or more sheets into the master sheet using the Place / Hierarchical Sheet command. Name the sheets and filenames something literal, like Main, or Power, etc. 
+  - Think this through carefully beforehand, as it's painful to change later. Refer to this [section](Schematics-(eeschema)#multi-sheet-schematics) for guidance. 
+  - Place a hierarchical sheet even if you think there will only be one sheet in the schematic. You might be wrong, and it makes things easier in any event.
+  - Be sure to set the grid to 0.050"
+- Copy component and footprint libraries from a previous project. Follow instructions [here](Library-Management#starting-a-new-project-with-libs-from-a-previous-project).
+- See this if you want to [start a new project using parts of an old schematic](Schematics-(eeschema)#starting-a-new-schematic-from-parts-of-an-old-one)
+
   - Always set the schematic grid to 0.050" to align with parts from the component library. Otherwise you are asking for trouble later.
   - Place and connect components
 - Associate footprints to components
