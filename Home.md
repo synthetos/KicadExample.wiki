@@ -1,3 +1,6 @@
+This wiki isn't really about the load cell amplifier, which is a trivial circuit for converting the tiny voltages coming from this [load cell](https://www.sparkfun.com/products/13329) or similar Wheatstone bridge cells to a range that a 3v ADC an use. It's really about.... 
+
+#Using Kicad 
 This wiki records things I figured out as I learned Kicad. It's meant as a tutorial and a refresher - mostly it's the things I forget or took too long to hunt down in the first place. All notes refer to Kicad 4.0.4-stable running on OSX 10.10.5 with a retina display on the main screen and a large external screen.
 
 ### Useful Stuff To Know Right Up Front
