@@ -41,7 +41,7 @@ To generate Gerbers and Drill File:
   - Solder paste clearance -0.001 inches
 - Use the `File/Plot` menu item to export gerbers. 
 - Select layers - these may be set correctly by default:
-  - Copper layers `.Cu` (4x)
+  - Copper layers `.Cu` (2x or 4x)
   - Paste layers `.Paste` (2x)
   - Silk layers `.SilkS` (2x)
   - Mask layers `.Mask` (2x)
@@ -51,7 +51,7 @@ To generate Gerbers and Drill File:
   - Plot Footprint Values - ON (to capture test point values)
   - Exclude PCB edge layer from other layers - ON
 - Generate and review outputs
-  - Browse to `ProjectOutputs` directory in top of dialog box
+  - Browse to `ProjectOutputs` directory in top of dialog box (accept relative path)
   - Hit `Plot`
 - Generate Drill file
   - Hit `Generate Drill File` (or alternately `Open File / Fabrication Outputs / Drill File` from the main tab bar)
