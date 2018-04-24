@@ -4,18 +4,18 @@ Some useful tutorials:
 - Generating a BOM https://contextualelectronics.com/learning/generating-bills-of-material-in-kicad-4-0/
 
 ### Checklist
-- [ ] Make sure the layout has copper planes filled (B)
-- [ ] Run DRC one last time
-- [ ] Check for 3 unobstructed top-side fiducials
-- [ ] Check Layer Alignment target and Drill / Place file targets correctly located (lower left zero)
-- [ ] Do you have all the [test points](Schematics-(eeschema)#test-points) you need?
-- [ ] Do you like all your silks?
-- [ ] Board number and revision level silk is correct
-- [ ] Graphics are in place
-- [ ] Update /File/Page Settings with current date and confirm it's the correct revision (do this for both the schematics and the layout files) 
-- [ ] Close and save all files (schematic, layout, any of the editors or helpers)
-- [ ] Github work area is clean and committed (do a commit if necessary)
-- [ ] Re-open the schematic and layout files to continue
+- [x] Make sure the layout has copper planes filled (B)
+- [x] Run DRC one last time
+- [x] Check for 3 unobstructed top-side fiducials
+- [x] Check Layer Alignment target and Drill / Place file targets correctly located (lower left zero)
+- [x] Do you have all the [test points](Schematics-(eeschema)#test-points) you need?
+- [x] Do you like all your silks?
+- [x] Board number and revision level silk is correct
+- [x] Graphics are in place
+- [x] Update /File/Page Settings with current date and confirm it's the correct revision (do this for both the schematics and the layout files) 
+- [x] Close and save all files (schematic, layout, any of the editors or helpers). Collect all windows back to the main screen before closing (and committing).
+- [x] Github work area is clean and committed (do a commit if necessary)
+- [x] Re-open the schematic and layout files to continue
 
 ### PDF files
 - Print the schematic as a PDF and name the file with the appropriate revision. You may need to set that page size from A4 to US letter.
