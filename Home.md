@@ -21,4 +21,5 @@ This wiki records things I figured out as I learned Kicad. It's meant as a tutor
 - Things that don't work, or work inconsistently. This could be operator error as I may be in the wrong mode.
   - `W` does not change track width
 - **Multi-screen window management is wonky**. If you spread out the windows across multiple screens then revert to a single screen Kicad will not "collect" the windows back onto the single screen. If you know you are going back to a single screen it's a good idea to collect your windows (all of them, including the library editors, etc) back to the single screen before exiting Kicad or unplugging the external screen. If you cannot find a window you may need to go to OSX Preferences, Change screen resolution to a lower resolution, then change back to gather off-screen windows. Also, sometimes a 4 finger touchpad swipe will also work to find the lost windows.
+  - Collect windows before committing as the current Kicad window manager settings will also propagate to the commit and some hapless downstream user.
 
