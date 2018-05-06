@@ -99,7 +99,7 @@ I found the easiest way to do this is to use the global libs as an exchange. Pub
 https://www.snapeda.com/home/
 
 To Import
-1. Download the .mod file into your own library landing area (that won;t get clobbered by a Kicad update)
+1. Download the .mod file into your own library landing area (that won't get clobbered by a Kicad update)
 2. Go to PcbNew and open the footprint editor. Open the library into which you want to import the new footprint
 3. From menu: File / Load Footprint / Import Footprint from File
 4. Select the .mod file your just downloaded.
