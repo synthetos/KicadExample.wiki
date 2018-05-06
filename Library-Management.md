@@ -94,7 +94,8 @@ Create a new component from an existing component in a different library
 ## Moving Parts Between Projects
 I found the easiest way to do this is to use the global libs as an exchange. Publish a component or footprint into the global from one project, then pick it up and either use it directly from the global lib, or pull it into the local lib. If you pull, you need to change something - anything - or it will not allow you to save the component. Also, this means both projects need to have the global libraries registered.
 
-## SnapEDA - Lots of Useful Parts and Footprints
+## Sources for Libraries and Parts 
+### SnapEDA - Lots of Useful Parts and Footprints
 https://www.snapeda.com/home/
 
 To Import
@@ -105,3 +106,8 @@ To Import
 5. Save the footprint to that library
 
 https://www.reddit.com/r/KiCad/comments/2em0ub/is_there_a_way_to_convert_the_mod_files_to_pretty/
+
+### Sparkfun KiCad Libraries
+https://github.com/sparkfun/SparkFun-KiCad-Libraries
+
+Has some good solder jumpers and other parts
