@@ -70,13 +70,13 @@ To generate Gerbers and Drill File:
 - BOM
   - Select `File/Fabrication Outputs/BOM`
   - Navigate to `ProjectOutputs`
-  - Use the default name (e.g. `gQuadratic.csv`) so it can be used as input to the Python script
+  - Use the default name (e.g. `gQuadratic.csv`) so it can be used as input to the BOM-cleaner Python script
   - Hit `SAVE`
-  - Notes
-     - If you use the raw Kicad BOM output, `filename.csv` actually uses semicolons as delimiters, so it must be IMPORTed into Excel as a text file.
-     - This was such a pain that I wrote gQuadratic-BOM-cleaner.py to pre-process the BOM for import to Excel. (look in ProjectOutputs - it requires Python 3). The cooked output can be opened in Excel as a CSV, and the component refdes's have all been sorted properly (a major pain otherwise). _(See similar file for gQuintic or other projects)_
-     - Note that some identical components may end up on different BOM lines if the Values had any differences. For example, C4 and C14 (0402 0.01**uF**) is a different BOM line than C5, C9, C36, C41, 0402 0.01**uf** caps.
-     - Note that refdes lists in the Kicad raw output are not sorted. You may want to do this yourself. 
+  - Notes:
+     - If you use the raw Kicad BOM output, `filename.csv` actually uses semicolons as delimiters, so it must be IMPORTed into Excel as a text file. Also, the refdes's are in some random order.
+     - This was such a pain that I wrote BOM-cleaner.py to pre-process the BOM for import to Excel (requires Python 3). The cooked output can be opened in Excel as a CSV, and the component refdes's have all been sorted properly (a major pain otherwise). You will need to change the filenames at the top of the script to work with your setup and project files. 
+     - Note that some identical components may end up on different BOM lines if the Values had any differences. For example, C4 and C14 (0402 0.01u**F**) is a different BOM line than C5, C9, C36, C41, 0402 0.01u**f** caps. Careful.
+     - Note that line items are not sorted in any useful way.
 - PNP file
   - Select `File/Fabrication Outputs`
   - Select `Footprint Position (.pos) File`
