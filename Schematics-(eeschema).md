@@ -21,9 +21,9 @@ There is no way to copy and paste in Kicad 4.0. So the best I've found is to cop
 - Move the existing page out of the way by hiding it or renaming it (don't worry about the .bak file)
 - Copy the source page from the previous project into the directory and rename to the target page
 - Open the page
-- Reset the annotation by using `Annotate schematic components`
-  - `Use Entire Schematic` 
-  - `Reset Existing Annotation`
+- Reset the annotation by using **Annotate schematic components**:
+  - `Use Entire Schematic`
+  - `Reset, but do not swap any annotated multi-unit parts`
 
 ## General Discussion
 
