@@ -28,7 +28,7 @@ Some useful tutorials:
     - 1 page per layer
   - Page Options - Set to US Letter, Format for any printer
 - Print a 'top' file with just the front copper and front silk using 'Single Page'
-
+- Check the PDFs before committing
 
 ### Gerbers and Drill File
 These are placed in the `ProjectOutputs` directory (my convention). <br>
