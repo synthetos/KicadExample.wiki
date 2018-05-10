@@ -18,6 +18,11 @@ Some useful tutorials:
 - [x] Re-open the schematic and layout files to continue
 
 ### PDF files
+These are placed in the `ProjectOutputs` directory (my convention)<br>
+- Naming conventions
+   - PROJECTNAME_revA_schematics.pdf
+   - PROJECTNAME_revA_layout.pdf
+   - PROJECTNAME_revA_layout_top.pdf
 - Print the schematic as a PDF and name the file with the appropriate revision. You may need to set that page size from A4 to US letter.
 - Print the layout file as a PDF:
   - Print all copper layers, paste, silk, mask and edge
