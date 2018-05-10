@@ -37,7 +37,7 @@ These are placed in the `ProjectOutputs` directory (my convention)<br>
 
 ### Gerbers and Drill File
 These are placed in the `ProjectOutputs` directory (my convention). <br>
-_Tip: If you are making a revision of an existing project you can delete all files in ProjectOutputs to ensure old files with different names don't make it into the current revision (you can always get them back using git)._
+_Tip: If you are making a revision of an existing project you can delete all gerber and drill files in ProjectOutputs to ensure old files with different names don't make it into the current revision (you can always get them back using git)._
 
 To generate Gerbers and Drill File:
 - Make sure the layout has copper planes filled (B)
