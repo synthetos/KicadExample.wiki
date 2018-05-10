@@ -19,14 +19,14 @@ Some useful tutorials:
 
 ### PDF files
 - Print the schematic as a PDF and name the file with the appropriate revision. You may need to set that page size from A4 to US letter.
-- Print the layout file as a PDF. Considerations:
-  - Print all copper layers, past, silk, mask and edge
+- Print the layout file as a PDF:
+  - Print all copper layers, paste, silk, mask and edge
   - Optionally increase scale. 1.4 is good for a 4.25" board, 2.0 if smaller
   - Other options
     - Default pen size 0.001"
     - Real drill
-    - Single Page
-  - Page Options - US Letter, Format for any printer
+    - 1 page per layer
+  - Page Options - Set to US Letter, Format for any printer
 - Print a 'top' file with just the front copper and front silk using 'Single Page'
 
 
