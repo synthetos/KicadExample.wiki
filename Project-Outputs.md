@@ -14,7 +14,7 @@ Some useful tutorials:
 - [x] Graphics are in place
 - [x] Update /File/Page Settings with current date and confirm it's the correct revision (do this for both the schematics and the layout files) 
 - [x] Close and save all files (schematic, layout, any of the editors or helpers). Collect all windows back to the main screen before closing (and committing).
-- [x] Github work area is clean and committed (do a commit if necessary)
+- [x] Do a semi-final git commit to make sure Github work area is clean
 - [x] Re-open the schematic and layout files to continue
 
 ### PDF files
