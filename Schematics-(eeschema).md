@@ -48,7 +48,7 @@ It's impossible. Other than laying out the sheets in some logical order you have
 Be careful if you reset your annotation if you have already generated a PCB! The layout can get screwed up. Some observations:
 - When re-annotating in eeschema:
   - `Use the entire schematic`
-  - `Reset existing annotation`
+  - `Reset, but do not swap any annotated multi-unit parts`
   - `Sort components by X position`
   - `Use first free number in schematic` 
 - When importing the netlist be sure to import by Timestamp if you have re-annotated, not by Component (which is the default). It's also helpful to Change Footprint, and Delete Extra Footprints. **WARNING: If you have added static vias according to the method on the Layout page do NOT Delete Extra Footprints or you will lose all the vias.**
