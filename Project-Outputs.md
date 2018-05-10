@@ -5,14 +5,17 @@ Some useful tutorials:
 
 ### Checklist
 - [x] Make sure the layout has copper planes filled (B)
-- [x] Run DRC one last time
 - [x] Check for 3 unobstructed top-side fiducials
 - [x] Check Layer Alignment target and Drill / Place file targets correctly located (lower left zero)
 - [x] Do you have all the [test points](Schematics-(eeschema)#test-points) you need?
+  - JTAG programming pins
+  - All power rails, ground, frame ground
+  - All inputs and outputs
 - [x] Do you like all your silks?
 - [x] Board number and revision level silk is correct
 - [x] Graphics are in place
 - [x] Update /File/Page Settings with current date and confirm it's the correct revision (do this for both the schematics and the layout files) 
+- [x] Run DRC one last time
 - [x] Close and save all files (schematic, layout, any of the editors or helpers, Excel sheets, part data sheets or other related files). Collect all Kicad windows back to the main screen before closing (and committing).
 - [x] Do a semi-final git commit to make sure Github work area is clean
 - [x] Re-open the schematic and layout files to continue
