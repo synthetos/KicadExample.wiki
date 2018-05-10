@@ -45,7 +45,8 @@ To generate Gerbers and Drill File:
   - Solder mask clearance 0.003 inches
   - Solder mask min width 0.001 inches
   - Solder paste clearance -0.001 inches
-- Use the `File/Plot` menu item to export gerbers. 
+- Use the `File/Plot` menu item to export gerbers
+- Set `Output Directory` to ProjectOutputs/ (or create it first and set it). Can use relative path.
 - Select layers - these may be set correctly by default:
   - Copper layers `.Cu` (2x or 4x)
   - Paste layers `.Paste` (2x)
