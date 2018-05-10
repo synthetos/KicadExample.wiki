@@ -8,9 +8,10 @@ Some useful tutorials:
 - [x] Check for 3 unobstructed top-side fiducials
 - [x] Check Layer Alignment target and Drill / Place file targets correctly located (lower left zero)
 - [x] Do you have all the [test points](Schematics-(eeschema)#test-points) you need?
-  - JTAG programming pins
   - All power rails, ground, frame ground
   - All inputs and outputs
+  - Communications pins - USB, serial IO, I2C, SPI
+  - JTAG programming pins
 - [x] Do you like all your silks?
 - [x] Board number and revision level silk is correct
 - [x] Graphics are in place
