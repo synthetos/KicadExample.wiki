@@ -20,4 +20,4 @@ This project was set up starting with a new (empty) github repo then adding in t
 Kicad does not have an easy way to clone a new project from an existing one. This is as close as I can get.
 
 * Create a new empty repo in github named what you want
-* [Clone the repo](https://github.com/synthetos/LoadCellAdapter/wiki/New-Project#setup-github-project) into a your new project directory  
+* [Setup Github Project](https://github.com/synthetos/LoadCellAdapter/wiki/New-Project#setup-github-project) (see above) by cloning the repo into a your new project directory  
