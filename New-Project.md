@@ -10,7 +10,7 @@ Start a new project using these steps. Continue if you want to clone an existing
 This sets up a github repo to start from. It's also possible to start with an existing Kicad project directory and make a repo from it. Other source-code control systems should be similar - this is not tightly-coupled to github.
 * Create a new github repository with a cute name, like `LoadCellAmplifier`. Get a Readme so you can clone it. Put a license in it, too.
 * Clone the repo to your local disk under a new project directory. Make the new project directory and clone the repo into it. This will make a sub-directory with the name of the Github repo - something like `/LoadCellProject/LoadCellAmplifier`.
-* Create the Following directories under the repo dir ``/LoadCellProject/LoadCellAmplifier'
+* Create the Following directories under the repo dir `/LoadCellProject/LoadCellAmplifier`
   * `/ProjectLibrary` - for Kicad components and footprints
   * `/ProjectOutputs` - for everything you send to fab: gerbers, drill tape...
   * `/ProjectDatasheets` - data sheets & 3rd party docs 
