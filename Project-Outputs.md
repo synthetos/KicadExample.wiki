@@ -22,7 +22,7 @@ Some useful tutorials:
 - [x] Re-open the schematic and layout files to continue
 
 ### PDF files
-These are placed in the `ProjectOutputs` directory (my convention)<br>
+These are placed in the `ProjectOutputs` directory, or in the ProjectOtherFiles if you don;t want to send these to fab. (my conventions)<br>
 - Naming conventions
    - PROJECTNAME_revA_schematics.pdf
    - PROJECTNAME_revA_layout.pdf
