@@ -69,20 +69,15 @@ This step does some basic setup of the newly created schematic file.
     * Add files `To the current project only` (Finish)
 * Save and close the PCB file
 
-## Leave Now, or Clone A Project
+## Start or Clone the Project
 **Now is a good time to do a Project Setup Commit to git and push to origin.**
 
-If you are just starting a new project you can leave now and go to these pages:
-* Start a [new schematic](Schematics-(eeschema)#starting-a-new-schematic) using the instructions on that page
-* Start a [new layout](Layout-(pcbnew)#starting-a-new-layout) using PCBnew
+If you are just starting a new project you can leave now and go to these steps:
+* Start a [new schematic](Schematics-(eeschema)#starting-a-new-schematic)
+* Start a [new layout](Layout-(pcbnew)#starting-a-new-layout)
 
-These further steps are for cloning an existing project
-
-## Cloning A Project
 Kicad does not have a real way to clone a new project from an existing one, so this is as close as I can get. These steps assume the source schematic is set up using the [Multi-Sheet Schematic](https://github.com/synthetos/LoadCellAdapter/wiki/Schematics-(eeschema)#multi-sheet-schematics) style - with a master sheet containing only hierarchical child pages, and one or more child pages with the actual circuits.
 
-### 1. Build The Pages
-
-* Place one or more sheets into the master sheet using the Place / Hierarchical Sheet command and drawing a box for each sheet. Name the sheets and filenames something literal and functional, like Main, or Power, Motor1, etc. 
-  * Place a hierarchical sheet even if you think there will only be one sheet in the schematic. You might be wrong, and it makes things easier in any event.
-* See this if you want to [start a new project using parts of an old schematic](#importing-schematics-from-a-previous-project)
+If you want to start from an existing project use these steps:
+* Start a [schematic from an existing schematic](Schematics-(eeschema)#importing-schematics-from-a-previous-project)
+* Start a [new layout](Layout-(pcbnew)#starting-a-new-layout) using PCBnew
