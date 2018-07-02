@@ -56,13 +56,15 @@ This step does some basic setup of the newly created schematic file.
   * Set page size to US letter if you don't have an A4 printer
   * Set date, revision, title, company... as required and hit OK to accept
 * Register Component Libraries
-  * From menu: _/Tools/Library Editor_
-    * From menu: _/Preferences/Component Libraries_
-      * Use Add to add _Active.lib, _Passive.lib, & _Connector.lib - in the ProjectLibrary directory
-      * These can me multi-selected using SHIFT
-      * OPEN these files
-      * Once back on the Component Libraries dialog you must hit OK to complete this action
-      * Re-open Component Libraries to confirm that these have been added to the bottom of the list
+  * From menu: _/Preferences/Footprint Libraries Wizard
+    * Select `Files on my computer` and use NEXT to navigate to ProjectLibrary directory
+    * SHIFT-select all the _xxxxx.pretty directories and hit NEXT
+    * Confirm the files (Next)
+    * Add files `To the current project only` (Finish)
+* Save and close the PCB file
+
+Now is a good time to commit to git and push to origin.
+
 
 - Install Footprint Libraries
   - From Eeschema (or elsewhere) Open Footprint Editor (Green 6 pin DIP icon with a pencil)
