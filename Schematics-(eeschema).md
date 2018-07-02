@@ -36,6 +36,7 @@ Kicad does not natively support multi-sheet schematics. You need to work it manu
 - https://www.youtube.com/watch?v=XD_PaSrLKBk  - Hierarchical Schematic (for reference)
 
 Key points from the Flat Schematic Tutorial
+- Use _/Place/Hierarchical Sheet_ to create a child page
 - The sheet that opens with a new schematic will become the master sheet on which all the other sheets (child sheets) will reside.  
 - Create the child sheets. 
   - Think through how many sheets you will need and the sequence you want the refdes annotation to execute. They will be numbered internally in this order (by timestamp), and the refdes annotation will execute in this order. You can add and delete sheets later, but they will sequence in time-order regardless of how you arrange them on the master sheet.
