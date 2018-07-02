@@ -70,8 +70,8 @@ Create a new component from an existing component in a different library
 
 ## Starting a New Project with Libs from a Previous Project 
 - Create or copy /ProjectLibrary directory under the main directory
-  - The directory will look something like this: `YourProject/ProjectLibrary`
-  - Copy in the entire ProjectLibrary directory from the project you want to import
+  - The directory will look something like this: `/YourProject/ProjectLibrary`
+  - Copy in the entire ProjectLibrary directory from the project you want to import. Don't worry about .bak or .bck files
   - If you don't have a previous project use this one, as it has all the libs but a minimum number of components, and has some you will probably want - like resistors, capacitors, fiducials, test points, etc.
 - Open the .sch file to get better access to the library tools (in eeschema)
 - Install Component Libraries
