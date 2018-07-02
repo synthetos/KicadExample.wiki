@@ -33,6 +33,7 @@ This sets up a github repo to start from. Other source-code control systems shou
 Skip this step if you are cloning an existing project - move on the next step instead.
 * Start a [new schematic](Schematics-(eeschema)#starting-a-new-schematic) using the instructions on that page
 * Start a [new layout](Layout-(pcbnew)#starting-a-new-layout) using PCBnew
+* You may want to commit at this point and push the repo back to origin
 * You are done with these instructions
 
 ### Cloning A Project
