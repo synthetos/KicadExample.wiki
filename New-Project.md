@@ -37,4 +37,6 @@ Skip this step if you are cloning an existing project - move on the next step in
 * You are done with these instructions
 
 ### Cloning A Project
-Kicad does not have a real way to clone a new project from an existing one, so this is as close as I can get. These steps assume the source schematic has a master page containing only hierarchical child pages, and one or more child pages with the actual circuits
+Kicad does not have a real way to clone a new project from an existing one, so this is as close as I can get. These steps assume the source schematic has a master page containing only hierarchical child pages, and one or more child pages with the actual circuits.
+
+Perform these steps adfter you have [created the Kicad project](#Start-a-Kicad-Project) and [copied and registered the component and footprint libraries](Library-Management#starting-a-new-project-with-libs-from-a-previous-project).
