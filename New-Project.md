@@ -18,6 +18,12 @@ This sets up a github repo to start from. Other source-code control systems shou
   * `/ProjectOutputs` - for everything you send to fab: gerbers, drill tape...
   * `/ProjectDatasheets` - data sheets & 3rd party docs 
   * `/ProjectOtherFiles` - other stuff like PDF printouts, excel workbooks, etc.
+* Edit the default .gitignore. We suggest:
+  * Add:
+    * *.DS_Store
+    * ProjectOutputs.zip
+  * Delete:
+    * *.net
 * It's also possible to start with an existing Kicad project directory. Do the above steps apart from the existing project, then copy the existing project into it to populate the git repo.
 
 ### 2. Start a Kicad Project
