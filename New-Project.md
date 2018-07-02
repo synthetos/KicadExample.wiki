@@ -69,33 +69,19 @@ This step does some basic setup of the newly created schematic file.
     * Add files `To the current project only` (Finish)
 * Save and close the PCB file
 
-Now is a good time to commit to git and push to origin.
+## Leave Now, or Clone A Project
+**Now is a good time to do a Project Setup Commit to git and push to origin.**
 
-
-- Install Footprint Libraries
-  - From Eeschema (or elsewhere) Open Footprint Editor (Green 6 pin DIP icon with a pencil)
-  - Open Preferences/Footprint Libraries Manager
-  - Select Project Specific Libraries
-  - Select Append With Wizard
-    - Navigate to the footprint libraries (.pretty) in the ProjectLibrary directory
-    - Multi-Select all four libs (including the _Archive lib if it exists)
-    - Select for local project only (not global)
-  - It's also a good idea at this point to register your global footprint libs
-  - Close the footprint editor
-
-* Open the schematic file and do these [initialization steps]()
+If you are just starting a new project you can leave now and go to these pages:
 * Start a [new schematic](Schematics-(eeschema)#starting-a-new-schematic) using the instructions on that page
 * Start a [new layout](Layout-(pcbnew)#starting-a-new-layout) using PCBnew
-* You may want to commit at this point and push the repo back to origin
-* You are done with these instructions
-* Skip this step if you are cloning an existing project - move on the next step instead.
 
-### Cloning A Project
-Kicad does not have a real way to clone a new project from an existing one, so this is as close as I can get. These steps assume the source schematic has a master page containing only hierarchical child pages, and one or more child pages with the actual circuits.
+These further steps are for cloning an existing project
 
-Perform these steps adfter you have [created the Kicad project](#Start-a-Kicad-Project) and [copied and registered the component and footprint libraries](Library-Management#starting-a-new-project-with-libs-from-a-previous-project).
+## Cloning A Project
+Kicad does not have a real way to clone a new project from an existing one, so this is as close as I can get. These steps assume the source schematic is set up using the [Multi-Sheet Schematic](https://github.com/synthetos/LoadCellAdapter/wiki/Schematics-(eeschema)#multi-sheet-schematics) style - with a master sheet containing only hierarchical child pages, and one or more child pages with the actual circuits.
 
-
+### 1. Build The Pages
 
 * Place one or more sheets into the master sheet using the Place / Hierarchical Sheet command and drawing a box for each sheet. Name the sheets and filenames something literal and functional, like Main, or Power, Motor1, etc. 
   * Place a hierarchical sheet even if you think there will only be one sheet in the schematic. You might be wrong, and it makes things easier in any event.
