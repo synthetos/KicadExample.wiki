@@ -1,31 +1,34 @@
 ## Starting a New Schematic
 We are going to make a flat multi-sheet schematic, even if there is only one sheet. Think through your pages carefully beforehand, as it's painful to change later. Refer to this [section](#multi-sheet-schematics) for guidance.
-- If you have not already, [import / create component and footprint libraries](Library-Management#starting-a-new-project-with-libs-from-a-previous-project).
-- Create a new schematic
-  - Open the schematic (.sch) file generated when the project was created
-  - Place one or more sheets into the master sheet using the Place / Hierarchical Sheet command and drawing a box for each sheet. Name the sheets and filenames something literal and functional, like Main, or Power, Motor1, etc. 
-   - Place a hierarchical sheet even if you think there will only be one sheet in the schematic. You might be wrong, and it makes things easier in any event.
-  - Set the schematic grid to 0.050" to align with parts from the component library. Otherwise you are asking for trouble later as parts won't connect to wires.
-- See this if you want to [start a new project using parts of an old schematic](#importing-schematics-from-a-previous-project)
-- Design the schematic
-  - Place and connect components
-  - Associate footprints to components
-    - Run CvPcb from icon to associate components to footprints
-    - **TIP:** Be sure all similar components use the exact same part Label, not just something equivalent, or they will be on different lines in the BOM. For example, resistors 10K and 10 Kohm will show up as 2 different line items.
-  - Run ERC on the schematic
-  - Generate the Netlist
-  - Now you are ready for creating the layout
 
-### Importing Schematics from a Previous Project
+### Create Libraries
+* If you have not already, [import / create component and footprint libraries](Library-Management#starting-a-new-project-with-libs-from-a-previous-project).
+
+### Create a new schematic
+* Open the schematic (.sch) file generated when the project was created
+* Place one or more sheets into the master sheet using the Place / Hierarchical Sheet command and drawing a box for each sheet. Name the sheets and filenames something literal and functional, like Main, or Power, Motor1, etc. 
+  * Place a hierarchical sheet even if you think there will only be one sheet in the schematic. You might be wrong, and it makes things easier in any event.
+  * Set the schematic grid to 0.050" to align with parts from the component library. Otherwise you are asking for trouble later as parts won't connect to wires.
+* See this if you want to [start a new project using parts of an old schematic](#importing-schematics-from-a-previous-project)
+### Design the schematic
+* Place and connect components
+* Associate footprints to components
+  * Run CvPcb from icon to associate components to footprints
+  * **TIP:** Be sure all similar components use the exact same part Label, not just something equivalent, or they will be on different lines in the BOM. For example, resistors 10K and 10 Kohm will show up as 2 different line items.
+* Run ERC on the schematic
+* Generate the Netlist
+* Now you are ready for creating the layout
+
+## Importing Schematics from a Previous Project
 There is no way to copy and paste in Kicad 4.0. So the best I've found is to copy a page from the source project into the target page of the new project. This is one reason to use flat multi-sheet structures.
-- Move the existing page out of the way by hiding it or renaming it (don't worry about the .bak file)
-- Copy the source page from the previous project into the directory and rename to the target page
-- Open the page
-- Reset the annotation by using **Annotate schematic components**:
-  - `Use Entire Schematic`
-  - `Reset, but do not swap any annotated multi-unit parts`
+* Move the existing page out of the way by hiding it or renaming it (don't worry about the .bak file)
+* Copy the source page from the previous project into the directory and rename to the target page
+* Open the page
+* Reset the annotation by using **Annotate schematic components**:
+  * `Use Entire Schematic`
+  * `Reset, but do not swap any annotated multi-unit parts`
 
-## General Discussion
+# General Discussion
 
 ### Multi-Sheet Schematics
 Kicad does not natively support multi-sheet schematics. You need to work it manually. I found it best to build a flat schematic using the technique in the tutorial below.
