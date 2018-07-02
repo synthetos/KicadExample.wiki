@@ -4,7 +4,7 @@ This page describes starting a new project. Some assumptions:
 * A pre-existing Kicad project (like this one!) is available to get some libraries from
 
 # New Project Steps
-Start a new project using these steps, which walk through creating a blank project and repo, then continue by showing how to bootstrap an existing Kicad project into a new project (which is mostly what I do).
+Start a new project using these steps, which walk through creating a blank project and repo, setting up the files, then [optionally] bootstrapping an existing Kicad project into the new project.
 
 ### 1. Setup a New Github Repo
 This sets up a github repo to start from. Other source-code control systems should be similar - this is not tightly-coupled to github.
