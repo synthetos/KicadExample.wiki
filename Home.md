@@ -17,10 +17,10 @@ This wiki records things I figured out as I learned Kicad. It's meant as a tutor
 * **Use 0.050" grid and inches for all schematic operations**. When placing pins in a component use 0.050 grid or you might not be able to wire them up once you place the component onto the schematic (if the grids don’t align).
 * **Be sure you save often** as Kicad crashes on occasion, so . Things I have seen:
   - Switching Canvas to Cairo almost always crashes
-  - Infinite Mac beachballs that never quit. Requires a hard kill. It will often beachball if you scroll way out (to make a small layout) when trying to move a group. Careful with the scroll wheel, Eugene!
-  - The grouping box goes crazy and jumps to a random part of he screen. Restart to fix.
+  - Infinite Mac beachballs that never quit. Requires a hard kill. It will often beachball if you scroll way out (to make a small layout) when trying to move a group. Careful with that scroll wheel, Eugene!
+  - The grouping box goes crazy and jumps to a random part of the screen. Restart to fix.
 * Things that don't work, or work inconsistently. This could be operator error as I may be in the wrong mode.
   - `W` does not change track width
-* **Multi-screen window management is wonky**. If you spread out the windows across multiple screens then revert to a single screen Kicad will not "collect" the windows back onto the single screen. If you know you are going back to a single screen it's a good idea to collect your windows (all of them, including the library editors, etc) back to the single screen before exiting Kicad or unplugging the external screen. If you cannot find a window you may need to go to OSX Preferences, Change screen resolution to a lower resolution, then change back to gather off-screen windows. Also, sometimes a 4 finger touchpad swipe will also work to find the lost windows.
-  - Collect windows before committing as the current Kicad window manager settings will also propagate to the commit and some hapless downstream user.
+* **Multi-screen window management is wonky**. If you spread out the windows across multiple screens then revert to a single screen Kicad will not "collect" the windows back onto the single screen. If you know you are going back to a single screen it's a good idea to collect your windows (all of them, including the library editors & browers, footprint assignment dialog, etc.) back to the single screen before exiting Kicad or unplugging the external screen. If you cannot find a window you may need to go to OSX Preferences, change screen resolution to a lower resolution, then change back to gather off-screen windows. Also, sometimes a 4 finger touchpad swipe will also work to find the lost windows.
+  - Collect windows before committing as the current Kicad window manager settings will also propagate to the commit and screw up some hapless downstream user.
 
