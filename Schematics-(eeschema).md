@@ -21,9 +21,10 @@ We are going to make a flat multi-sheet schematic, even if there is only one she
 
 ## Importing Schematics from a Previous Project
 There is no way to copy and paste in Kicad 4.0. So the best I've found is to copy a page from the source project into the target page of the new project. This is one reason to use flat multi-sheet structures.
-* Move the existing page out of the way by hiding it or renaming it (don't worry about the .bak file)
-* Copy the source page from the previous project into the directory and rename to the target page
-* Open the page
+* Create the child pages that mirror the source project
+* Move the existing child pages that you want replace out of the way by hiding or renaming them (don't worry about the .bak files)
+* Copy the source pages from the previous project into the directory and exactly rename to the target page
+* Open the page(s)
 * Reset the annotation by using **Annotate schematic components**:
   * `Use Entire Schematic`
   * `Reset, but do not swap any annotated multi-unit parts`
