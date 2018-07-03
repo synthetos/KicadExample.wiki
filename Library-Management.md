@@ -21,7 +21,14 @@ In short it consists of:
 - Rely on the project's github repo for revision management for the project as well as it's libraries. This way each project has completely self-contained libraries with no external dependencies or risks of things changing outside the project.
 - At the end of the project you can optionally generate a footprint archive. `_Archive.pretty`
 
-Note: I used to also create global libs with double underscore in some other directory. I've abandoned this, however for a few reasons: 
+### Global Libraries
+I also use global libs - these are the same active/passive/connector, but with double underscore in the name. These are located in my personal 'global kicad' directory (e.g. /Projects/Kicad), and NOT in the Kicad libraries provided at installation (/Libraries/Applications/Kicad on the mac) some other directory. 
+
+These are useful if you want to transfer components from one project to another, want to to 'register' your local components for use in other projects, or want to keep a set of common components for use across projects. Components can be exported from a source project to a global lib, then imported from the global lib to the local lib.
+
+There are problems with this approach. 
+
+I've abandoned this, however for a few reasons: 
 - It's not clear where these should be maintained to make them sharable, and I don't want to deal with another repo or worse yet a git submodule.
 - My project parts often go through different revisions so it's not a good idea to "update" older projects with new revisions.
 - It's easy enough to import parts from the Kicad libraries or other projects when you need them.
