@@ -35,8 +35,8 @@ Open Kicad and create a new Kicad project under the github directory
 ### 3. Copy Initial Libraries
 This step moves initial component and footprint libraries into place but does not yet register them.
 * Copy in the entire ProjectLibrary directory from the source project. This directory should contain the single-underscore libraries such as _active.lib. Don't worry about .bak or .bck files - just get them all.
-* If you don't have a source project use this one; it has all the libs but a minimum number of specialized components, and has some you will probably want - like resistors, capacitors, fiducials, test points, etc.
-* [Optional] Copy or create global libraries to your personal Kicad global directory.
+* If you don't have a source project use this project; it has all the libs but a minimum number of specialized components, and has some you will probably want - like resistors, capacitors, fiducials, test points, etc.
+* [Optional] Copy or create global libraries. This step is optional, but is useful if you want to use the global libraries to transfer components from one project to another, to 'register' your local components for use in other projects, or to keep a set of common components for use across projects (See [Footnote 1]()). Components can be exported from a source project to the global lib, then imported from the global lib to the local.to your personal Kicad global directory.
 * For a full treatment of this topic see [Starting A New Project With Libs For A Previous Project](Library-Management#starting-a-new-project-with-libs-from-a-previous-project)
 
 ### 4. Setup Schematic File and Register Component Libraries
@@ -55,7 +55,7 @@ This step does some basic setup of the newly created schematic file.
       * OPEN these files
       * Once back on the Component Libraries dialog you must hit OK to complete this action
       * Re-open Component Libraries to confirm that these have been added to the bottom of the list
-* Register global libraries: This step is optional, but is useful if you want to use the global libraries to transfer components from one project to another, or 'register' your local components for use in other projects. Components can be exported from a source project to the global lib, then imported from the global lib to the local.
+* Register global libraries:
   * From menu: _/Tools/Library Editor_
     * From menu: _/Preferences/Component Libraries_
       * Use `Add` to add __Active.lib, __Passive.lib, & __Connector.lib - as global libs 
@@ -92,3 +92,13 @@ Kicad does not have a real way to clone a new project from an existing one, so t
 If you want to start from an existing project use these steps:
 * Start a [schematic from an existing schematic](Schematics-(eeschema)#importing-schematics-from-a-previous-project)
 * Start a [new layout](Layout-(pcbnew)#starting-a-new-layout) using PCBnew
+
+# Footnotes
+### Footnote 1: About Global Libraries
+Global libraries can be useful if you want to transfer components from one project to another, want to 'register' your local components for use in other projects, or want to to keep a set of common components for use across projects. Components can be exported from a source project to the global lib, then imported from the global lib to the local.
+
+This is not without caveats. If you use a component from a global library in a project, then change that component or foot print later in the global library 
+
+.to your personal Kicad global directory.
+Footnote 1
+
