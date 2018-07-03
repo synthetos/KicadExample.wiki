@@ -44,7 +44,7 @@ This step does some basic setup of the newly created schematic file.
 * Right click on the page and use _Grid Select_ to set the grid to 0.050". This will make it align with parts from the component library. Otherwise you are asking for trouble later as parts won't connect to wires.
 * From menu: _/File/Page settings_:
   * Set page size to US letter if you don't have an A4 printer
-  * Set date, revision, title, company... as required and hit OK to accept
+  * Set date, revision, title, company... as required and hit OK to accept. Recommend making Title very descriptive.
 * Register Component Libraries
   * From menu: _/Tools/Library Editor_
     * From menu: _/Preferences/Component Libraries_  (add project specific / local libraries)
