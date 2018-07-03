@@ -93,6 +93,4 @@ If you are just starting a new project you can leave now and go to these steps:
 
 Kicad does not have a real way to clone a new project from an existing one, so this is as close as I can get. These steps assume the source schematic is set up using the [Multi-Sheet Schematic](https://github.com/synthetos/LoadCellAdapter/wiki/Schematics-(eeschema)#multi-sheet-schematics) style - with a master sheet containing only hierarchical child pages, and one or more child pages with the actual circuits.
 
-If you want to start from an existing project use these steps:
-* Start a [schematic from an existing schematic](Schematics-(eeschema)#importing-schematics-from-a-previous-project)
-* Start a [new layout](Layout-(pcbnew)#starting-a-new-layout) using PCBnew
+[Clone a Project](Schematics-(eeschema)#cloning-a-project-importing-from-a-previous-project)
