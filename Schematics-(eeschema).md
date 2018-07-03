@@ -19,8 +19,8 @@ We are going to make a flat multi-sheet schematic, even if there is only one she
 * Generate the Netlist
 * Now you are ready for creating the layout
 
-## Cloning a Project: Importing Schematics and PCB from a Previous Project
-There is no way to copy and paste in Kicad 4.0. So the best I've found is to copy a page from the source project into the target page of the new project. This is one reason to use flat multi-sheet structures.
+## Cloning a Project: Importing from a Previous Project
+There is no way to copy and paste in Kicad 4.0. So the best I've found is to copy pages from the source project into the target page of the new project. This is one good reason to use flat, multi-sheet schematics.
 * Create the child pages that mirror the source project by using _/Place/Hierarchical Sheet_ 
 * Save and close the schematic file
 * Move the existing child pages that you want replace out of the way by hiding them (don't worry about the .bak files)
