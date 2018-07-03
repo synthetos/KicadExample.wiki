@@ -53,7 +53,7 @@ This step does some basic setup of the newly created schematic file.
       * OPEN these files
       * Once back on the Component Libraries dialog you must hit OK to complete this action
       * Re-open Component Libraries to confirm that these have been added to the bottom of the list
-* Register global libraries. This step is not completely necessary, but is useful if you want to use the global libraries to transfer components from one project to another, or 'register' your local components for use in other projects. Components can be exported from a source project to the global lib, then imported form the global lib to the local.
+* Register global libraries. This step is optional, but is useful if you want to use the global libraries to transfer components from one project to another, or 'register' your local components for use in other projects. Components can be exported from a source project to the global lib, then imported form the global lib to the local.
   * From menu: _/Tools/Library Editor_
     * From menu: _/Preferences/Component Libraries_ (add global libraries)
       * Use `Add` to add __Active.lib, __Passive.lib, & __Connector.lib - as global libs 
