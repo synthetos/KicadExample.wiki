@@ -21,9 +21,9 @@ This sets up a github repo to start from. Other source-code control systems shou
 * Edit the default .gitignore. We suggest:
   * Add:
     * *.DS_Store
-    * ProjectOutputs.zip
+    * *.zip
   * Comment out (#) or delete:
-    * *.net
+    * # *.net
 * It's also possible to start with an existing Kicad project directory. Do the above steps apart from the existing project, then copy the existing project into it to populate the git repo.
 
 ### 2. Start a Kicad Project
