@@ -22,7 +22,7 @@ This sets up a github repo to start from. Other source-code control systems shou
   * Add:
     * *.DS_Store
     * ProjectOutputs.zip
-  * Delete:
+  * Comment out (#) or delete:
     * *.net
 * It's also possible to start with an existing Kicad project directory. Do the above steps apart from the existing project, then copy the existing project into it to populate the git repo.
 
