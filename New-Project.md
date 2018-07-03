@@ -96,13 +96,3 @@ Kicad does not have a real way to clone a new project from an existing one, so t
 If you want to start from an existing project use these steps:
 * Start a [schematic from an existing schematic](Schematics-(eeschema)#importing-schematics-from-a-previous-project)
 * Start a [new layout](Layout-(pcbnew)#starting-a-new-layout) using PCBnew
-
-# Footnotes
-### Footnote 1: About Global Libraries
-Global libraries can be useful if you want to transfer components from one project to another, want to 'register' your local components for use in other projects, or want to to keep a set of common components for use across projects. Components can be exported from a source project to the global lib, then imported from the global lib to the local.
-
-This is not without caveats. If you use a component from a global library in a project, then change that component or foot print later in the global library 
-
-.to your personal Kicad global directory.
-Footnote 1
-
