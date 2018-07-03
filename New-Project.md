@@ -19,11 +19,8 @@ This sets up a github repo to start from. Other source-code control systems shou
   * `/ProjectDatasheets` - data sheets & 3rd party docs 
   * `/ProjectOtherFiles` - other stuff like PDF printouts, excel workbooks, etc.
 * Edit the default .gitignore. We suggest:
-  * Add:
-    * .DS_Store
-    * *.zip
-  * Comment out (#) or delete:
-    * *.net
+  * Add: `.DS_Store` and `*.zip`
+  * Comment out (#) `# *.net` (or delete it)
 * It's also possible to start with an existing Kicad project directory. Do the above steps apart from the existing project, then copy the existing project into it to populate the git repo.
 
 ### 2. Start a Kicad Project
@@ -88,7 +85,7 @@ This step does some basic setup of the newly created schematic file.
 * Save and close the PCB file
 
 ## Start or Clone the Project
-**Now is a good time to do a Project Setup Commit to git and push to origin.**
+**Now is a good time to do an Initial Project Setup commit to git and push to origin.**
 
 If you are just starting a new project you can leave now and go to these steps:
 * Start a [new schematic](Schematics-(eeschema)#starting-a-new-schematic)
