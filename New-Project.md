@@ -34,28 +34,30 @@ Open Kicad and create a new Kicad project under the github directory
 
 ### 3. Copy Initial Libraries
 This step moves initial component and footprint libraries into place but does not yet register them.
-* Copy in the entire ProjectLibrary directory from the source project. Don't worry about .bak or .bck files
+* Copy in the entire ProjectLibrary directory from the source project. This directory should contain the single-underscore libraries such as _active.lib. Don't worry about .bak or .bck files - just get them all.
 * If you don't have a source project use this one; it has all the libs but a minimum number of specialized components, and has some you will probably want - like resistors, capacitors, fiducials, test points, etc.
+* [Optional] Copy or create global libraries to your personal Kicad global directory.
 * For a full treatment of this topic see [Starting A New Project With Libs For A Previous Project](Library-Management#starting-a-new-project-with-libs-from-a-previous-project)
 
 ### 4. Setup Schematic File and Register Component Libraries
 This step does some basic setup of the newly created schematic file. 
 * Open _project_.pro, then from there open the schematic (.sch) file
 * Right click on the page and use _Grid Select_ to set the grid to 0.050". This will make it align with parts from the component library. Otherwise you are asking for trouble later as parts won't connect to wires.
-* From menu: _/File/Page settings_:
-  * Set page size to US letter if you don't have an A4 printer
-  * Set date, revision, title, company... as required and hit OK to accept. Recommend making Title very descriptive.
-* Register Component Libraries
+* Setup pages:
+  * From menu: _/File/Page settings_:
+    * Set page size to US letter if you don't have an A4 printer
+    * Set date, revision, title, company... as required and hit OK to accept. Recommend making Title very descriptive.
+* Register local libraries:
   * From menu: _/Tools/Library Editor_
-    * From menu: _/Preferences/Component Libraries_  (add project specific / local libraries)
+    * From menu: _/Preferences/Component Libraries_
       * Use `Add` to add _Active.lib, _Passive.lib, & _Connector.lib - in the ProjectLibrary directory
       * These can me multi-selected using SHIFT
       * OPEN these files
       * Once back on the Component Libraries dialog you must hit OK to complete this action
       * Re-open Component Libraries to confirm that these have been added to the bottom of the list
-* Register global libraries. This step is optional, but is useful if you want to use the global libraries to transfer components from one project to another, or 'register' your local components for use in other projects. Components can be exported from a source project to the global lib, then imported form the global lib to the local.
+* Register global libraries: This step is optional, but is useful if you want to use the global libraries to transfer components from one project to another, or 'register' your local components for use in other projects. Components can be exported from a source project to the global lib, then imported from the global lib to the local.
   * From menu: _/Tools/Library Editor_
-    * From menu: _/Preferences/Component Libraries_ (add global libraries)
+    * From menu: _/Preferences/Component Libraries_
       * Use `Add` to add __Active.lib, __Passive.lib, & __Connector.lib - as global libs 
       * These can me multi-selected using SHIFT
       * OPEN these files
