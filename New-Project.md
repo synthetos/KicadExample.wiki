@@ -47,37 +47,44 @@ This step does some basic setup of the newly created schematic file.
   * From menu: _/File/Page settings_:
     * Set page size to US letter if you don't have an A4 printer
     * Set date, revision, title, company... as required and hit OK to accept. Recommend making Title very descriptive.
-* Register local libraries:
+* Register local component libraries:
   * From menu: _/Tools/Library Editor_
     * From menu: _/Preferences/Component Libraries_
       * Use `Add` to add _Active.lib, _Passive.lib, & _Connector.lib - in the ProjectLibrary directory
       * These can me multi-selected using SHIFT
       * OPEN these files
+      * Check that these have been added at the bottom
       * Once back on the Component Libraries dialog you must hit OK to complete this action
-      * Re-open Component Libraries to confirm that these have been added to the bottom of the list
-* Register global libraries:
+* Register global component libraries [optional]:
   * From menu: _/Tools/Library Editor_
     * From menu: _/Preferences/Component Libraries_
       * Use `Add` to add __Active.lib, __Passive.lib, & __Connector.lib - as global libs 
       * These can me multi-selected using SHIFT
       * OPEN these files
+      * Check that these have been added at the bottom
       * Once back on the Component Libraries dialog you must hit OK to complete this action
-      * Re-open Component Libraries to confirm that these have been added to the bottom of the list
-
 * Close the Part Library Editor; save and close the schematic file
 
 ### 5. Setup PCB File and Register Footprint Libraries
 * Open _project_.pro, then from there open the PCB (.kicad_pcb) file
-* Right click on the page and use set the grid to something reasonable like 1 mil
-* From menu: _/File/Page settings_:
-  * Set page size to US letter if you don't have an A4 printer
-  * Set date, revision, title, company... as required and hit OK to accept
-* Register Component Libraries
+* Right click on the page and use set the grid to something reasonable like 1 mil. 
+  * If the screen does not size and move correctly resize the window (who knows why?)
+* Setup pages:
+  * From menu: _/File/Page settings_:
+    * Set page size to US letter if you don't have an A4 printer
+    * Set date, revision, title, company... as required and hit OK to accept. Use the same Title as in the schematic.
+* Register local footprint libraries
+  * From menu: _/Preferences/Footprint Libraries Wizard
+    * Select `Files on my computer` and use NEXT to navigate to ProjectLibrary directory which will be under `Users`
+    * SHIFT-select all the _xxxxx.pretty directories and hit NEXT
+    * Confirm the files (Next)
+    * Add files `To the current project only` (Finish)
+* Register global footprint libraries [optional]
   * From menu: _/Preferences/Footprint Libraries Wizard
     * Select `Files on my computer` and use NEXT to navigate to ProjectLibrary directory
     * SHIFT-select all the _xxxxx.pretty directories and hit NEXT
     * Confirm the files (Next)
-    * Add files `To the current project only` (Finish)
+    * Add files `To global library configuration (visible by all projects)` (Finish)
 * Save and close the PCB file
 
 ## Start or Clone the Project
