@@ -34,7 +34,7 @@ There is no way to copy and paste in Kicad 4.0. So the best I've found is to cop
   * Hide the kicad_pcb file
   * Copy in and rename the source kicad_pcb file
   * Re-open the PCB editor
-* Go a git commit
+* Do a git commit
 
 # General Discussion
 
