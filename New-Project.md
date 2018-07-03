@@ -1,7 +1,7 @@
 This page describes starting a new project. Some assumptions:
 * Kicad is already installed. Refer to the tutorials if you need help installing
 * Github is used for the source code repository, with a local copy of git
-* A pre-existing Kicad project (like this one!) is available to get some libraries from
+* A pre-existing Kicad project (like this one!) is available to get some starter libraries from
 
 # New Project Steps
 Start a new project using these steps, which walk through creating a blank project and repo, setting up the files, then [optionally] bootstrapping an existing Kicad project into the new project.
@@ -47,12 +47,21 @@ This step does some basic setup of the newly created schematic file.
   * Set date, revision, title, company... as required and hit OK to accept
 * Register Component Libraries
   * From menu: _/Tools/Library Editor_
-    * From menu: _/Preferences/Component Libraries_
-      * Use Add to add _Active.lib, _Passive.lib, & _Connector.lib - in the ProjectLibrary directory
+    * From menu: _/Preferences/Component Libraries_  (add project specific / local libraries)
+      * Use `Add` to add _Active.lib, _Passive.lib, & _Connector.lib - in the ProjectLibrary directory
       * These can me multi-selected using SHIFT
       * OPEN these files
       * Once back on the Component Libraries dialog you must hit OK to complete this action
       * Re-open Component Libraries to confirm that these have been added to the bottom of the list
+* Register global libraries. This step is not completely necessary, but is useful if you want to use the global libraries to transfer components from one project to another, or 'register' your local components for use in other projects. Components can be exported from a source project to the global lib, then imported form the global lib to the local.
+  * From menu: _/Tools/Library Editor_
+    * From menu: _/Preferences/Component Libraries_ (add global libraries)
+      * Use `Add` to add __Active.lib, __Passive.lib, & __Connector.lib - as global libs 
+      * These can me multi-selected using SHIFT
+      * OPEN these files
+      * Once back on the Component Libraries dialog you must hit OK to complete this action
+      * Re-open Component Libraries to confirm that these have been added to the bottom of the list
+
 * Close the Part Library Editor; save and close the schematic file
 
 ### 5. Setup PCB File and Register Footprint Libraries
