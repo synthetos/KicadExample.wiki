@@ -41,5 +41,18 @@ Things that don't work, or work inconsistently. This could be operator error as 
 * `W` does not change track width
 
 ### Multi-screen window management is broken
-This is an issue if you work on 2 or more screens. If you use Kicad windows across multiple screens then revert to a single screen Kicad will not "collect" its windows back onto the single screen. If you know you are going back to a single screen it's a good idea to collect your windows (all of them, including the library editors & browsers, component / footprint association dialog, etc.) back to the single screen before exiting Kicad or unplugging the external screen. If you cannot find a window you may need to go to OSX Preferences, change screen resolution to a lower resolution, then change back to gather off-screen windows. Also, sometimes a 4 finger touchpad swipe will also work to find a lost window or dialog box.
-  - Collect windows before making a major commit as the current Kicad window manager settings will also propagate to the commit and screw up some hapless downstream user.
+This is an issue if you work on 2 or more screens. If you use Kicad windows across multiple screens then revert to a single screen Kicad will not "collect" its windows back onto the single screen. If you know you are going back to a single screen it's a good idea to collect your windows back to the single screen before exiting Kicad or unplugging the external screen - all of them, including the library editors & browsers, component / footprint association dialog, etc.
+
+The screen locations are stored in the project files that commit to git, so it's a good idea to collect windows before making a major commit to save your future self and other hapless downstream users the hassle.
+
+**Finding Lost Windows**: If on a single screen and you can't find a window or dialog box (instructions for Mac laptop):
+* A 4 finger touchpad swipe may work to find a lost window or dialog box
+* If the window is "lost" on another screen go to OSX Preferences, change to a lower screen resolution, resize and close the window, then change back to your original resolution. Try opening that window again.
+
+**Checklist for Commits**
+Here are all the windows you want to open and verify are collected before making a release commit
+- [x] Verify that the .pro window is on the main screen (not the external screen)
+- [x] Open schematic editor, and some children:
+  - [x] Part Library Editor
+  - [x] Part Library Browser
+  - [x] CvPCB to associate components and footprints
