@@ -54,7 +54,7 @@ Here are all the windows you want to open and verify are showing on the main scr
   - [x] CvPCB to associate components and footprints
 - [x] PCB Editor (pcbnew)
   - [x] Footprint Editor
-  - [x] Footprint Library Browser
+  - [x] Footprint Viewer
 - [X] Also on the project.pro toolbar: 
   - [x] Gerber Viewer (gerbview)
   - [x] Bitmap 2 Component
