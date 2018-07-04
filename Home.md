@@ -41,18 +41,27 @@ Things that don't work, or work inconsistently. This could be operator error as 
 * `W` does not change track width
 
 ### Multi-screen window management is broken
-This is an issue if you work on 2 or more screens. If you use Kicad windows across multiple screens then revert to a single screen Kicad will not "collect" its windows back onto the single screen. If you know you are going back to a single screen it's a good idea to collect your windows back to the single screen before exiting Kicad or unplugging the external screen - all of them, including the library editors & browsers, component / footprint association dialog, etc.
+This is an issue if you work on 2 or more screens. If you use Kicad windows across multiple screens then revert to a single screen Kicad will not "collect" its windows back onto the single screen. If you know you are going back to a single screen it's a good idea to collect your windows back to the main screen before exiting Kicad or unplugging the external screen(s). You must collect all of the windows, including the library editors & browsers, CvPCB-to-associate-components-and-footprints dialog, etc.
 
 The screen locations are stored in the project files that commit to git, so it's a good idea to collect windows before making a major commit to save your future self and other hapless downstream users the hassle.
+
+**Checklist for Commits**
+Here are all the windows you want to open and verify are showing on the main screen:
+- [x] Main project.pro window
+- [x] Schematic editor (eeschema) and some children:
+  - [x] CvPCB to associate components and footprints
+  - [x] Part Library Editor
+  - [x] Part Library Browser
+- [x] PCB Editor (pcbnew)
+  - [x] Footprint Editor
+  - [x] Footprint Library Browser
+- [X] Also on the project.pro toolbar: 
+  - [x] Gerber Viewer (gerbview)
+  - [x] Bitmap 2 Component
+  - [x] PCB Calculator
+  - [x] PI Editor
 
 **Finding Lost Windows**: If on a single screen and you can't find a window or dialog box (instructions for Mac laptop):
 * A 4 finger touchpad swipe may work to find a lost window or dialog box
 * If the window is "lost" on another screen go to OSX Preferences, change to a lower screen resolution, resize and close the window, then change back to your original resolution. Try opening that window again.
 
-**Checklist for Commits**
-Here are all the windows you want to open and verify are collected before making a release commit
-- [x] Verify that the .pro window is on the main screen (not the external screen)
-- [x] Open schematic editor, and some children:
-  - [x] Part Library Editor
-  - [x] Part Library Browser
-  - [x] CvPCB to associate components and footprints
