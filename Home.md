@@ -49,9 +49,9 @@ The screen locations are stored in the project files that commit to git, so it's
 Here are all the windows you want to open and verify are showing on the main screen:
 - [x] Main project.pro window
 - [x] Schematic editor (eeschema) and some children:
-  - [x] CvPCB to associate components and footprints
   - [x] Part Library Editor
   - [x] Part Library Browser
+  - [x] CvPCB to associate components and footprints
 - [x] PCB Editor (pcbnew)
   - [x] Footprint Editor
   - [x] Footprint Library Browser
