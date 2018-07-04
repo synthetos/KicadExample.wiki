@@ -1,7 +1,7 @@
 This wiki isn't really about the load cell amplifier, which is a trivial circuit for converting the tiny voltages coming from this [load cell](https://www.sparkfun.com/products/13329) or similar Wheatstone bridge cells to a range that a 3v ADC can use. It's really about.... 
 
 # Using Kicad 
-This wiki records things I figured out as I learned Kicad. It's meant as a tutorial and a refresher - mostly it's the things I forget or took too long to hunt down in the first place. All notes refer to Kicad 4.0.4-stable running on OSX 10.10.5 with a retina display on the main screen and a large external screen.
+This wiki records things I figured out learning Kicad. It's meant as combination tutorial, refresher, and set of checklists. All notes refer to Kicad 4.0.4-stable running on OSX 10.10.5 (or later) with a retina display on the main screen and a large external screen.
 
 ### Useful Stuff To Know Right Up Front
 - Use ? to find hotkeys
@@ -12,8 +12,8 @@ This wiki records things I figured out as I learned Kicad. It's meant as a tutor
 - If you are new to Kicad I'd recommend watching the [Tutorials](Tutorials-and-Reference) listed, then going through the [Starting a New Project](New-Project) page.
 
 ### Some Warnings and Gotchas
-* **Annotations**: Be very careful if you reset your schematic annotation if you have already generated a PCB! It can get royally screwed up. If you have multi-part components (like quad op-amps) be sure the reset using `Reset, but do not swap any annotated multi-unit parts` or you will lose your routing. 
-* **Importing netlist into PCB**: be sure to import by timestamp if you have re-annotated, not refdes (which is the default). Also, you want to Delete Extra Footprints or you may end up with extra parts with the same refdes. Even so, you may end up having to manually re-assign footprints if a footprint has changed in the netlist import.
+* **Annotations**: Be very careful with schematic annotation - especially if you have already generated a PCB! part annotations (refdes's) are not very flexible and are driven by heirarchical sheet page ordering, component location within a page, and other factors. If you have multi-part components (like quad op-amps) be sure the reset using `Reset, but do not swap any annotated multi-unit parts` or you may lose your previous routing.
+* **Importing netlist into PCB**: Be sure to import by timestamp if you have re-annotated, not refdes (which is the default). Also, `Delete Extra Footprints` or you may end up with extra parts with the same refdes. Careful of footprints - in some cases I have to manually re-assign footprints if a footprint has changed in the netlist import. Any items manually placed in the PCB that are not also in the schematic can also get lost, which is why there are test points, fiducials, and some specialized footprints in my default libraries.
 * **Use 0.050" grid and inches for all schematic operations**. When placing pins in a component use 0.050 grid or you might not be able to wire them up once you place the component onto the schematic (if the grids don’t align).
 * **Be sure you save often** as Kicad crashes on occasion, so . Things I have seen:
   - Switching Canvas to Cairo almost always crashes
