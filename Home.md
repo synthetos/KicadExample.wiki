@@ -17,8 +17,10 @@ Some of these are addressed elsewhere in this wiki, but here are some major anno
 ### Use 0.050" grid for all schematic operations
 When placing pins in a component use 0.050 grid or you might not be able to wire them up once you place the component onto the schematic (if the grids don’t align).
 
-### Annotations 
-Be very careful with schematic annotation - especially if you have already generated a PCB! part annotations (refdes's) are not very flexible and are driven by heirarchical sheet page ordering, component location within a page, and other factors. If you have multi-part components (like quad op-amps) be sure the reset using `Reset, but do not swap any annotated multi-unit parts` or you may lose your previous routing.
+### Automatic Part Annotation 
+Be very careful with the schematic annotation tool - especially if you have already generated a PCB! 
+* Part annotations (refdes's) are not very flexible and are driven by hierarchical sheet create-time ordering, component location within a page, and other factors. 
+* If you have multi-part components (like quad op-amps) be sure the reset using `Reset, but do not swap any annotated multi-unit parts` or you may lose your previous PCB routing.
 
 ### Importing netlist into PCB
 Lessons leaarned:
@@ -30,14 +32,14 @@ Lessons leaarned:
 
 ### Save Often
 Be sure you save often** as Kicad crashes on occasion, so . Things I have seen:
-  - Infinite Mac beachballs that never quit. Requires a hard kill. It will often beachball if you scroll way out (to make a small layout) when trying to move a group. Careful with that scroll wheel, Eugene!
-  - The grouping box goes crazy and jumps to a random part of the screen. Restart to fix.
-  - Switching Canvas to Cairo almost always crashes
+* Infinite Mac beachballs that never quit. Requires a hard kill. It will often beachball if you scroll way out (to make a small layout) when trying to move a group. Careful with that scroll wheel, Eugene!
+* The grouping box goes crazy and jumps to a random part of the screen. Restart to fix.
+* Switching Canvas to Cairo almost always crashes
 
 ### DFW Inconsistencies
 Things that don't work, or work inconsistently. This could be operator error as I may be in the wrong mode.
-  - `W` does not change track width
+* `W` does not change track width
 
 ### Multi-screen window management is broken
-If you spread out the windows across multiple screens then revert to a single screen Kicad will not "collect" its windows back onto the single screen. If you know you are going back to a single screen it's a good idea to collect your windows (all of them, including the library editors & browsers, component / footprint association dialog, etc.) back to the single screen before exiting Kicad or unplugging the external screen. If you cannot find a window you may need to go to OSX Preferences, change screen resolution to a lower resolution, then change back to gather off-screen windows. Also, sometimes a 4 finger touchpad swipe will also work to find a lost window or dialog box.
+This is an issue if you work on 2 or more screens. If you use Kicad windows across multiple screens then revert to a single screen Kicad will not "collect" its windows back onto the single screen. If you know you are going back to a single screen it's a good idea to collect your windows (all of them, including the library editors & browsers, component / footprint association dialog, etc.) back to the single screen before exiting Kicad or unplugging the external screen. If you cannot find a window you may need to go to OSX Preferences, change screen resolution to a lower resolution, then change back to gather off-screen windows. Also, sometimes a 4 finger touchpad swipe will also work to find a lost window or dialog box.
   - Collect windows before making a major commit as the current Kicad window manager settings will also propagate to the commit and screw up some hapless downstream user.
