@@ -18,7 +18,7 @@ Some useful tutorials:
 - [x] Update /File/Page Settings with current date and confirm it's the correct revision (do this for both the schematics and the layout files) 
 - [x] Run DRC one last time
 - [x] Close and save all files (schematic, layout, any of the editors or helpers, Excel sheets, part data sheets or other related files). Collect all Kicad windows back to the main screen before closing (and committing).
-- [x] Do a semi-final git commit to make sure Github work area is clean
+- [x] [Gather windows](#gathering-windows) and do a semi-final git commit to make sure Github work area is clean
 - [x] Re-open the schematic and layout files to continue
 
 ### PDF files
@@ -86,3 +86,13 @@ To generate Gerbers and Drill File:
   - Select `Footprint Position (.pos) File`
   - Hit `OK`. It will silently create a gQuadratic-top.pos file
   - Hit `Cancel` to exit
+
+## Footnotes
+
+### Gathering Windows
+
+  - Verify that the .pro window is on the main screen (not the external screen)
+  - Open schematic editor and verify; also open and verify:
+     - Part Library Editor
+     - Part Library Browser
+     - CvPCB to assiciate componetns and footprints
