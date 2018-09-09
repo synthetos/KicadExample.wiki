@@ -113,5 +113,6 @@ https://github.com/sparkfun/SparkFun-KiCad-Libraries
 
 Has some good solder jumpers and other parts
 
-### Samacsys
-http://search.samacsys.com/search.html?searchString=HDMI&source=63&country=GB&language=en
+### Other useful libraries
+- http://search.samacsys.com/search.html?searchString=HDMI&source=63&country=GB&language=en
+- https://github.com/sharebrained/library-kicad
