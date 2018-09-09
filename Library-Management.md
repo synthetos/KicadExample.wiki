@@ -112,3 +112,6 @@ https://www.reddit.com/r/KiCad/comments/2em0ub/is_there_a_way_to_convert_the_mod
 https://github.com/sparkfun/SparkFun-KiCad-Libraries
 
 Has some good solder jumpers and other parts
+
+### Samacsys
+http://search.samacsys.com/search.html?searchString=HDMI&source=63&country=GB&language=en
