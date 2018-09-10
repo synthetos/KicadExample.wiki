@@ -45,7 +45,7 @@ _Tip: If you are making a revision of an existing project you can delete all ger
 
 To generate Gerbers and Drill File:
 - Make sure the layout has copper planes filled (B)
-- In `Dimensions/Pads Mask Clearance` set the following values
+- In `Dimensions/Pads Mask Clearance` set or confirm the following values
   - Solder mask clearance 0.003 inches
   - Solder mask min width 0.001 inches
   - Solder paste clearance -0.001 inches
