@@ -58,8 +58,8 @@ To generate Gerbers and Drill File:
   - Mask layers `.Mask` (2x)
   - Edge.Cuts `Edge.Cuts` (1x)
 - Options - most are off, set as:
-  - Plot Footprint References - OFF
   - Plot Footprint Values - ON (to capture test point values)
+  - Plot Footprint References - OFF
   - Exclude PCB edge layer from other layers - ON
 - Generate and review outputs
   - Browse to `ProjectOutputs` directory in top of dialog box (accept relative path)
