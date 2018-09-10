@@ -6,7 +6,8 @@
   - Chose a lower left zero point on the page such that the board will fit nicely in the page and will be roughly centered once the board outline is drawn
   - Chose the starting location to be convenient integers (e.g. 3,6). This will make coordinate translations easier.
   - Draw the board outline starting from the zero point using the Edge Cuts layer and dotted line tool. Reduce grid size if necessary. The outline can be adjusted later, but you don't want to move the zero if you can avoid it.
-  - Place Layer Alignment Target (large crosshairs) and Origin Point for Drill and Place Files (small crosshairs) on the zero point
+  - Place Layer Alignment Target (large crosshairs) on the zero point
+  - Place Origin Point for Drill and Place Files (small crosshairs) on the zero point
 - Read the netlist using the `NET` toolbar icon. The settings I use are:
   - Footprint Selection = Timestamp
   - Exchange Footprint = Change (required to propagate changes to the schematic)
