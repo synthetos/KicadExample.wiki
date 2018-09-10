@@ -8,6 +8,10 @@
   - Draw the board outline starting from the zero point using the Edge Cuts layer and dotted line tool. Reduce grid size if necessary. The outline can be adjusted later, but you don't want to move the zero if you can avoid it.
   - Place Layer Alignment Target (large crosshairs) on the zero point
   - Place Origin Point for Drill and Place Files (small crosshairs) on the zero point
+  - In `Dimensions/Pads Mask Clearance` set the following values
+    - Solder mask clearance 0.003 inches
+    - Solder mask min width 0.001 inches
+    - Solder paste clearance -0.001 inches
 - Read the netlist using the `NET` toolbar icon. The settings I use are:
   - Footprint Selection = Timestamp
   - Exchange Footprint = Change (required to propagate changes to the schematic)
