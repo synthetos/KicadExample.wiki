@@ -7,6 +7,7 @@
   - Chose the starting location to be convenient integers (e.g. 3,6). This will make coordinate translations easier.
   - Draw the board outline starting from the zero point using the Edge Cuts layer and dotted line tool. Reduce grid size if necessary. The outline can be adjusted later, but you don't want to move the zero if you can avoid it.
   - Place Layer Alignment Target (large crosshairs) on the zero point
+    - Make this smaller and thinner as it is counted in OSHpark's $ calculations
   - Place Origin Point for Drill and Place Files (small crosshairs) on the zero point
   - In `Dimensions/Pads Mask Clearance` set the following values
     - Solder mask clearance 0.003 inches
