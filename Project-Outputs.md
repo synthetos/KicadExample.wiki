@@ -16,7 +16,7 @@ Some useful tutorials:
 - [x] Board number and revision level silk is correct
 - [x] Graphics are in place
 - [x] Update /File/Page Settings with current date and confirm it's the correct revision (do this for both the schematics and the layout files) 
-- [x] Run DRC one last time
+- [x] Run DRC one last time (this also ensures all copper planes are filled)
 - [x] Close and save all files (schematic, layout, any of the editors or helpers, Excel sheets, part data sheets or other related files). Collect all Kicad windows back to the main screen before closing (and committing).
 - [x] [Gather windows](KicadExample/wiki#multi-screen-window-management-is-broken) and do a semi-final git commit to make sure Github work area is clean
 - [x] Re-open the schematic and layout files to continue
