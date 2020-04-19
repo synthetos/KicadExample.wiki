@@ -26,7 +26,7 @@ This sets up a github repo to start from. Other source-code control systems shou
 ### 2. Start a Kicad Project
 Open Kicad and create a new Kicad project under the github directory
 * From menu /File/New Project/New Project:
-  * Navigate to the project directory and change the filename from untitled.pro to something useful. All the project files including the gerbers and drill file will have this name, so something short like `LoadCell` is handy. 
+  * In the dialog box, navigate to the top level of the Github folder hierarchy and rename the project from untitled.pro to something useful. All the project files including the gerbers and drill file will have this name, so something short like `LoadCell` is handy.
   * If asked, do NOT make a new directory - ignore that warning
 
 ### 3. Copy Initial Libraries
