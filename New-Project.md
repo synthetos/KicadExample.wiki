@@ -71,17 +71,10 @@ This step does some basic setup of the newly created schematic file.
     * Set page size to US letter if you don't have an A4 printer
     * Set date, revision, title, company... as required and hit OK to accept. Use the same Title as in the schematic.
 * Register local footprint libraries
-  * From menu: _/Preferences/Footprint Libraries Wizard
-    * Select `Files on my computer` and use NEXT to navigate to ProjectLibrary directory which will be under `Users`
-    * SHIFT-select all the _xxxxx.pretty directories and hit NEXT
-    * Confirm the files (Next)
-    * Add files `To the current project only` (Finish)
+  * From menu: _/Preferences/Manage Footprint Libraries Wizard
+    * Add the .pretty files to the local project similarly to the way you added the symbol files.
 * Register global footprint libraries [optional]
-  * From menu: _/Preferences/Footprint Libraries Wizard
-    * Select `Files on my computer` and use NEXT to navigate to ProjectLibrary directory
-    * SHIFT-select all the _xxxxx.pretty directories and hit NEXT
-    * Confirm the files (Next)
-    * Add files `To global library configuration (visible by all projects)` (Finish)
+  * From menu: _/Preferences/Footprint Libraries Wizard (like above, but in Global)
 * Save and close the PCB file
 
 ## Start or Clone the Project
