@@ -10,7 +10,7 @@ Start a new project using these steps, which walk through creating a blank proje
 This sets up a github repo to start from. Other source-code control systems should be similar - this is not tightly-coupled to github.
 * Create a new github repository with a cute name, like `LoadCellAmplifier`. 
   * Get a Readme so you can clone it
-  * Get a KICAD .gitignore. You may want to edit this later to not ignore project outputs, data sheets, and other files you may actually want in the project.
+  * Get a KICAD .gitignore. You may want to edit this later to not ignore project outputs, data sheets, and other files you may actually want in the project. On macOS use Command-Shift '.' (period) to reveal dot files.
   * Put a license in it, too. MIT is a very permissive, free-to-use license good for HW designs.
 * Clone the repo to your local disk under a new project directory. Make the new project directory and clone the repo into it. This will make a sub-directory with the name of the Github repo - something like `/LoadCellProject/LoadCellAmplifier`.
 * Create these directories under the repo directory /LoadCellProject/LoadCellAmplifier:
