@@ -36,7 +36,7 @@ This step moves initial component and footprint libraries into place but does no
 * [Optional] Copy or create global libraries. [See here for explanation and caveats](Library-Management#global-libraries). If you want to use global libs, copy them from a source to your personal global library directory. You will register them later. In this project these libs can be found in the `/GlobalLibrary` directory.
 * For a full treatment of this topic see [Starting A New Project With Libs For A Previous Project](Library-Management#starting-a-new-project-with-libs-from-a-previous-project)
 
-### 4. Setup Schematic File and Register Component Libraries
+### 4. Setup Schematic File and Register Component Symbol Libraries
 This step does some basic setup of the newly created schematic file. 
 * Open _project_.pro, then from there open the schematic (.sch) file
 * Right click on the page and use _Grid Select_ to set the grid to 0.050". This will make it align with parts from the component library. Otherwise you are asking for trouble later as parts won't connect to wires.
@@ -45,13 +45,13 @@ This step does some basic setup of the newly created schematic file.
     * Set page size to US letter if you don't have an A4 printer
     * Set date, revision, title, company... as required and hit OK to accept. Recommend making Title very descriptive.
 * Register local component libraries:
-  * From menu: _/Tools/Library Editor_
-    * From menu: _/Preferences/Component Libraries_
-      * Use `Add` to add _Active.lib, _Passive.lib, & _Connector.lib - in the ProjectLibrary directory
+  * From menu: _/Tools/Symbol Library Editor_
+    * From menu: _/Preferences/Manage Symbol Libraries_
+      * In `Project Specific Libraries` use `+` to add to libraries. In `Library Path` use the director dialog to add _Active.lib, _Passive.lib, & _Connector.lib. Set the nicknames to _Active, _Passive, _Connector so they group together at the bottom of the libraries list
       * These can me multi-selected using SHIFT
       * OPEN these files
       * Check that these have been added at the bottom
-      * Once back on the Component Libraries dialog you must hit OK to complete this action
+      * Once back on the main Libraries dialog you must hit OK to complete this action
 * Register global component libraries [optional]:
   * From menu: _/Tools/Library Editor_
     * From menu: _/Preferences/Component Libraries_
