@@ -39,12 +39,11 @@ There are some problems with this approach. Project parts often go through diffe
   - Select active library (leftmost book icon)
   - Create footprint(s) and save them
 
-### Create Component 
-Create a new component from an existing component in a different library
-- Open library editor (book with pencil), or from launcher
-- Open the existing library as the active library and locate the component to start from
-- Switch active library to the target library (or create a new one)
-- Click "Create New Component from the Current One"
+### Create or Clone a new Symbol (Component) 
+Create a new symbol from an existing symbol in a different library
+- Open symbol editor and select an existing symbol in some library
+- Save As into your target library
+- Open the target library and edit the symbol
 - Edit and save
   - **IMPORTANT** When placing pins in a component use 0.050 grid. Most parts are laid out this way (and all mine are, or should be). Otherwise you might not be able to wire them up once you place the component onto the schematic - since the grids may not align. It's also important to set the schematic grid tom 0.050 as well, so the parts fit. 
 - If you created a new library you must register the library – Preferences / Component Libraries
