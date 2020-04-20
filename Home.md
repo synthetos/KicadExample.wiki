@@ -3,6 +3,8 @@ This wiki isn't really about the load cell amplifier, which is a trivial circuit
 # Using Kicad 
 This wiki records things I figured out learning Kicad. It's meant as combination tutorial, refresher, and set of checklists. All notes refer to Kicad 4.0.4-stable running on OSX 10.10.5 (or later) with a retina display on the main screen and a large external screen.
 
+_Note: These pages are in the process of being updated for Kicad 5, but there's still a lot of Kicad 4 instructions until I get through this entire process._
+
 ### Useful Stuff To Know Right Up Front
 - Use ? to find hotkeys
 - Use middle click (scroll wheel) to drag screen around for navigation
