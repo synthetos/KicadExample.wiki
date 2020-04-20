@@ -1,3 +1,5 @@
+_This page has been selectively updated for Kicad 5, but some of the sections may still refer to Kicad 4 until I've had a chance to go through the entire thing._
+ 
 Kicad 4 library management is challenging (general consensus). The component and footprint libs are reasonably well organized but are fetched directly from Github, meaning that there is no guarantee that will not change on you at some later time. So it's important to manage your own libraries, or at least archive what you used in a project.
 
 It's best to watch these video tutorials from the [Getting To Blinky 4.0](https://www.youtube.com/playlist?list=PLy2022BX6Eso532xqrUxDT1u2p4VVsg-q) series first:
