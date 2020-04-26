@@ -56,7 +56,7 @@ This step does some basic setup of the newly created schematic file.
 * Register global component libraries [optional]:
   * From menu: _/Tools/Library Editor_
     * From menu: _/Preferences/Component Libraries_
-      * Use `Add` to add __Active.lib, __Passive.lib, & __Connector.lib - as global libs 
+      * Use `+` to add __Active.lib, __Passive.lib, & __Connector.lib - as global libs 
       * These can me multi-selected using SHIFT
       * OPEN these files
       * Check that these have been added at the bottom
