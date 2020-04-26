@@ -1,4 +1,4 @@
-_Note: This wiki was originally written for Kicad 4. It is in the process of being updated to Kicad 5._
+_Note: This wiki was originally written for Kicad 4. It is in the process of being updated to Kicad 5. It assumes MacOS on the local system, but should work under Linux and Windows as well by ignoring some macisms._
 
 This page describes starting a new project. Some assumptions:
 * Kicad 5.x is already installed. Refer to the tutorials if you need help installing
