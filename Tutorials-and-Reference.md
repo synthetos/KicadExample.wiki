@@ -6,7 +6,7 @@ Main project site and forum
 
 ## Video Tutorials
 ### Start Here --> Chris Gammell / Contextual Electronics – Getting to Blinky 4.0 series and previous course. These Kicad tutorials are invaluable
-- Getting to Blinky 4.0 Series
-  - https://www.youtube.com/playlist?list=PLy2022BX6Eso532xqrUxDT1u2p4VVsg-q
+- Getting to Blinky 5.0 Series
+  - https://www.youtube.com/results?search_query=getting+to+blinky+5.0
 - Series 6 - Kicad Layout
-  - https://www.youtube.com/playlist?list=PLy2022BX6EsruIak_WcLxy-P13BxecDk6
+  - https://www.youtube.com/playlist?list=PL3by7evD3F51fKkyrUbH-PCdwPCWc9F8a
