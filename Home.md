@@ -1,9 +1,9 @@
+_Note: This wiki was originally written for Kicad 4. It is in the process of being updated to Kicad 5. There may still be some Kicad 4 in there until it's done. It assumes MacOS on the local system, but should work under Linux and Windows as well by ignoring some macisms._
+
 This wiki isn't really about the load cell amplifier, which is a trivial circuit for converting the tiny voltages coming from this [load cell](https://www.sparkfun.com/products/13329) or similar Wheatstone bridge cells to a range that a 3v ADC can use. It's really about.... 
 
 # Using Kicad 
-This wiki records things I figured out learning Kicad. It's meant as combination tutorial, refresher, and set of checklists. All notes refer to Kicad 4.0.4-stable running on OSX 10.10.5 (or later) with a retina display on the main screen and a large external screen.
-
-_Note: These pages are in the process of being updated for Kicad 5, but there's still a lot of Kicad 4 instructions until I get through this entire process._
+This wiki records things I figured out learning Kicad. It's meant as combination tutorial, refresher, and set of checklists. All notes refer to Kicad 5.1.4 (or later) running on MacOS 10.14.x (or later) with a retina display on the main screen and a large external screen.
 
 ### Useful Stuff To Know Right Up Front
 - Use ? to find hotkeys
