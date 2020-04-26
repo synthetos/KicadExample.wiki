@@ -1,5 +1,7 @@
+_Note: This wiki was originally written for Kicad 4. It is in the process of being updated to Kicad 5._
+
 This page describes starting a new project. Some assumptions:
-* Kicad is already installed. Refer to the tutorials if you need help installing
+* Kicad 5.x is already installed. Refer to the tutorials if you need help installing
 * Github is used for the source code repository, with a local copy of git
 * A pre-existing Kicad project (like this one!) is available to get some starter libraries from
 
