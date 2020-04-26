@@ -68,7 +68,7 @@ This step does some basic setup of the newly created schematic file.
 * Right click on the page and use set the grid to something reasonable like 1 mil. 
   * If the screen does not size and move correctly resize the window (who knows why?)
 * Setup pages:
-  * From menu: _/File/Page settings_:
+  * From menu: _/File/Page Settings_:
     * Set page size to US letter if you don't have an A4 printer
     * Set date, revision, title, company... as required and hit OK to accept. Use the same Title as in the schematic.
 * Register local footprint libraries
