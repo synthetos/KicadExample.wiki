@@ -19,7 +19,7 @@ This sets up a github repo to start from. Other source-code control systems shou
   * `/ProjectOtherFiles` - other stuff like PDF printouts, excel workbooks, etc.
 * If you are not going to clone another project also create this one:
   * `/ProjectLibrary` - for Kicad components and footprints
-* Edit the default .gitignore. We suggest:
+* Edit the default .gitignore. Suggest adding:
   * Add: `.DS_Store` and `*.zip`
   * Comment out (#) `# *.net` (or delete it)
 * It's also possible to start with an existing Kicad project directory. Do the above steps apart from the existing project, then copy the existing project into it to populate the git repo.
@@ -32,8 +32,8 @@ Open Kicad and create a new Kicad project under the github directory
 
 ### 3. Copy Initial Libraries
 This step moves initial component and footprint libraries into place but does not yet register them.
-* Copy in the entire ProjectLibrary directory from the source project. This directory should contain the single-underscore libraries such as _active.lib. Don't worry about .bak or .bck files - just get them all.
-* If you don't have a source project use this project; it has all the libs but a minimum number of specialized components, and has some you will probably want - like resistors, capacitors, fiducials, test points, etc.
+* Copy in the entire `ProjectLibrary` directory from the source project. This directory should contain the single-underscore libraries such as _active.lib. Don't worry about .bak or .bck files - just get them all.
+* If you don't have a source project you can use this project; it has all the libs but a minimum number of specialized components, and has some you will probably want - like resistors, capacitors, fiducials, test points, etc.
 * [Optional] Copy or create global libraries. [See here for explanation and caveats](Library-Management#global-libraries). If you want to use global libs, copy them from a source to your personal global library directory. You will register them later. In this project these libs can be found in the `/GlobalLibrary` directory.
 * For a full treatment of this topic see [Starting A New Project With Libs For A Previous Project](Library-Management#starting-a-new-project-with-libs-from-a-previous-project)
 
