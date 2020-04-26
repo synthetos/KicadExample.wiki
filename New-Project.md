@@ -14,7 +14,7 @@ This sets up a github repo to start from. Other source-code control systems shou
   * Get a Readme so you can clone it
   * Get a KICAD .gitignore. You may want to edit this later to not ignore project outputs, data sheets, and other files you may actually want in the project. On macOS use Command-Shift '.' (period) to reveal dot files.
   * Put a license in it, too. MIT is a very permissive, free-to-use license good for HW designs.
-* Clone the repo to your local disk under a new project directory. Make the new project directory and clone the repo into it. This will make a sub-directory with the name of the Github repo - something like `/LoadCellProject/LoadCellAmplifier`.
+* Make the new project directory on your local system and clone the repo into it. This will make a sub-directory with the name of the Github repo - something like `/LoadCellProject/LoadCellAmplifier`.
 * Create these directories under the repo directory /LoadCellProject/LoadCellAmplifier:
   * `/ProjectLibrary` - for Kicad components and footprints
   * `/ProjectOutputs` - for everything you send to fab: gerbers, drill tape...
