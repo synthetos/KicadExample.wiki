@@ -48,8 +48,8 @@ This step does some basic setup of the newly created schematic file.
 * Register local component libraries:
   * From menu: _/Tools/Symbol Library Editor_
     * From menu: _/Preferences/Manage Symbol Libraries_
-      * In `Project Specific Libraries` use `+` to add to libraries. In `Library Path` use the director dialog to add _Active.lib, _Passive.lib, & _Connector.lib. Set the nicknames to _Active, _Passive, _Connector so they group together at the bottom of the libraries list
-      * These can me multi-selected using SHIFT
+      * In `Project Specific Libraries` use `+` to add to libraries. In `Library Path` use the directory dialog to add _Active.lib, _Passive.lib, & _Connector.lib. Set the nicknames to _Active, _Passive, _Connector so they group together at the bottom of the libraries list
+      * These can be multi-selected using SHIFT
       * OPEN these files
       * Check that these have been added at the bottom
       * Once back on the main Libraries dialog you must hit OK to complete this action
