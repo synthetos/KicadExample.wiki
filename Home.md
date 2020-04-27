@@ -7,8 +7,8 @@ This wiki records things I figured out learning Kicad. It's meant as combination
 
 ### Useful Stuff To Know Right Up Front
 - Use ? to find hotkeys
+- Delete hot key on Mac is `fn DELETE` (Kicad shows as funny X in an arrow symbol)
 - Use middle click (scroll wheel) to drag screen around for navigation
-- Delete hot key on Mac is <fn><DELETE> (Kicad shows as funny X in an arrow symbol)
 - The OpenGL canvas is best for routing as it does constraint routing (Default does not). 
   - The Default Canvas shows component spacing tolerances, so it's good for placing components
   - Cairo crashes my machine so I don't use it.
