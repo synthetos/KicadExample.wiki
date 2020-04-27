@@ -8,6 +8,7 @@ This wiki records things I figured out learning Kicad. It's meant as combination
 ### Useful Stuff To Know Right Up Front
 - Use ? to find hotkeys
 - Use middle click (scroll wheel) to drag screen around for navigation
+- Delete hot key on Mac is <fn><DELETE> (Kicad shows as funny X in an arrow symbol)
 - The OpenGL canvas is best for routing as it does constraint routing (Default does not). 
   - The Default Canvas shows component spacing tolerances, so it's good for placing components
   - Cairo crashes my machine so I don't use it.
@@ -25,7 +26,7 @@ Be very careful with the schematic annotation tool - especially if you have alre
 * If you have multi-part components (like quad op-amps) be sure the reset using `Reset, but do not swap any annotated multi-unit parts` or you may lose your previous PCB routing.
 
 ### Importing netlist into PCB
-Lessons leaarned:
+Lessons learned:
 * Be sure to import by timestamp, not refdes (which is the default)
 * Use `Delete Extra Footprints` or you may end up with extra parts with the same refdes
 * Careful of footprints - in some cases you have to manually re-assign footprints if a footprint has changed in the netlist import
