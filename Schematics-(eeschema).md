@@ -46,13 +46,14 @@ Kicad does not natively support multi-sheet schematics. You need to work it manu
 Key points from the Flat Schematic Tutorial
 - Use _/Place/Hierarchical Sheet_ to create a child page
 - The sheet that opens with a new schematic will become the master sheet on which all the other sheets (child sheets) will reside.  
-- Create the child sheets. 
+- Create the child sheets.
+  - Child sheets have gotten more flexible in 5.1. They can be renamed, moved around the main page, added and deleted as needed. But htere are still some caveats...
   - Think through how many sheets you will need and the sequence you want the refdes annotation to execute. They will be numbered internally in this order (by timestamp), and the refdes annotation will execute in this order. You can add and delete sheets later, but they will sequence in time-order regardless of how you arrange them on the master sheet.
   - Name the sheets clearly by function, e.g. Power, Main, Inputs, Motor1, and name the files so they group nicely, like LoadCell-power.sch, LoadCell-main.sch...
 - Use global labels to define signals that span sheets (do not use hierarchical labels)
 - When all the pages are placed you can use the Page Settings menu item from the Master sheet to propagate names and dates to all the child sheets
 
-_When I used hierarchical schematics the pins connected using Hierarchical Labels were not showing up in my rats nests. This makes using hierarchical sheets almost worthless, as you don't know which components belong on which sheets. This is why the project has 2 motor sheets instead of a single shared hierarchical sheet._
+_In Kicad 4 when I used hierarchical schematics the pins connected using Hierarchical Labels were not showing up in the rats nests. This makes using hierarchical sheets almost worthless, as you don't know which components belong on which sheets. Perhaps this has improved in 51. Don't know.
 
 ### Refdes Optimization, Annotations and Re-Annotations
 It's impossible. Other than laying out the sheets in some logical order you have very little control over what components receive what refdes. Component numbering is executed by page order and position on each page during the first annotation or any Reset of annotations. This calls for careful positioning of sub-circuits on a page if you want the refdes's to be half way rational. Diptrace is much better in this regard.
