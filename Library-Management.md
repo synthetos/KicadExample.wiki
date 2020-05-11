@@ -1,15 +1,12 @@
-_This page has been selectively updated for Kicad 5, but some of the sections may still refer to Kicad 4 until I've had a chance to go through the entire thing._
+_This page has been selectively updated for Kicad 5.1, but some of the sections may still refer to Kicad 4 until I've had a chance to go through the entire thing._
  
-Kicad 4 library management is challenging (general consensus). The component and footprint libs are reasonably well organized but are fetched directly from Github, meaning that there is no guarantee that will not change on you at some later time. So it's important to manage your own libraries, or at least archive what you used in a project.
+Kicad 5.1 library management is significantly easier than 4 (general consensus). 'components' are now 'symbols' and 'footprints' are still 'footprints'. Libs are reasonably well organized are not directly fetched from Github, meaning that (unlike in 4) they will not change on you at some later time. So it's less important to manage your own libraries, but there are still advantages for customizing symbols and footprints, and for archival.
 
-It's best to watch these video tutorials from the [Getting To Blinky 4.0](https://www.youtube.com/playlist?list=PLy2022BX6Eso532xqrUxDT1u2p4VVsg-q) series first:
-- [Creating Schematic Symbols (#2)](https://www.youtube.com/watch?v=EJJXThcSyKo&list=PLy2022BX6Eso532xqrUxDT1u2p4VVsg-q&index=2)
-- [Library Setup and Part Association (#4)](https://www.youtube.com/watch?v=qD9DvoVZpkk&list=PLy2022BX6Eso532xqrUxDT1u2p4VVsg-q&index=4)
-- [Creating a new Library and Footprint (#5)](https://www.youtube.com/watch?v=4HXUqu0HlHM&list=PLy2022BX6Eso532xqrUxDT1u2p4VVsg-q&index=5)
+You might want to watch the library management video tutorials from the Getting To Blinky 5. I skipped them this time.
 
 ## My Q&D Library Management Scheme
 In short it consists of:
-- Create 3 component libs and 3 corresponding footprint libs.
+- Create 3 symbol libs and 3 corresponding footprint libs.
   - _Active
   - _Passive (which includes all varieties of diodes, as well)
   - _Connector
@@ -24,7 +21,7 @@ In short it consists of:
 - At the end of the project you can optionally generate a footprint archive. `_Archive.pretty`
 
 ### Global Libraries
-I also use global libs - these are the same active/passive/connector, but with double underscore in the name. These are located in my personal 'global kicad' directory (e.g. /Projects/Kicad), and NOT in the Kicad libraries provided at installation (/Libraries/Applications/Kicad on the mac) some other directory. 
+I sometimes also use global libs - these are the same active/passive/connector, but with double underscore in the name. These are located in my personal 'global kicad' directory (e.g. /Projects/Kicad), and NOT in the Kicad libraries provided at installation (/Libraries/Applications/Kicad on the mac) some other directory. 
 
 These are useful if you want to transfer components from one project to another, want to to 'register' your local components for use in other projects, or want to keep a set of common components for use across projects. Components can be exported from a source project to a global lib, then imported from the global lib to the local lib.
 
