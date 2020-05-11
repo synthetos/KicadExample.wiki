@@ -43,10 +43,16 @@ Be sure you save often** as Kicad crashes on occasion, so . Things I have seen:
 Things that don't work, or work inconsistently. This could be operator error as I may be in the wrong mode.
 * `W` does not change track width
 
-### Multi-screen window management is broken
-This is an issue if you work on 2 or more screens. If you use Kicad windows across multiple screens then revert to a single screen Kicad will not "collect" its windows back onto the single screen. If you know you are going back to a single screen it's a good idea to collect your windows back to the main screen before exiting Kicad or unplugging the external screen(s). You must collect all of the windows, including the library editors & browsers, CvPCB-to-associate-components-and-footprints dialog, etc.
+### Mac Multi-screen window management is still broken in 5.1
+This is an issue if you work on 2 or more screens. If you use Kicad 5.1 windows across multiple screens then revert to a single screen (e.g. laptop) Kicad will now "collect" its windows back onto the single screen, but it will not resize the window for the (presumably) smaller screen, and you cannot resize it because the lower-right corner is off-screen. If this happens the only way I found to get that window back is to:
+- Select a smaller different screen resolution from System Preferences/Displays. Repaints the window so it fits on the new screen.
+- Resize the window slightly
+- Save and exit Kicad
+- Reset your screen to the desired resolution
+- Reopen Kicad
+This must be done for every window that was ever expanded in the second screen, including symbol and footprint editors, annotations, symbol/footprint matching, etc. It's best to do these all at once, or better yet, manually gather all your windows to the laptop if you know you are going to unplug from the second screen.
 
-The screen locations are stored in the project files that commit to git, so it's a good idea to collect windows before making a major commit to save your future self and other hapless downstream users the hassle.
+These screen locations are also stored in the project files that commit to git, so it's a good idea to collect windows before making a major commit to save your future self and other hapless downstream users the hassle.
 
 **Checklist for Commits**
 Here are all the windows you want to open and verify are showing on the main screen:
