@@ -29,17 +29,27 @@ There are some problems with this approach. Project parts often go through diffe
 
 ## Steps
 
-### Setup Libraries
-- Setup libraries and footprints if not already in existence
-  - Create new footprint library (or use existing lib)
-  - Add new library to libraries (global)
-    - Preferences / Footprint Libraries Manager
-    - Preferences / Footprint Libraries Wizard
-  - Select active library (leftmost book icon)
-  - Create footprint(s) and save them
+### Symbol Libraries
+- Open `Tools/Symbol Library Editor` from Schematic editor
+  - Open `Preferences/Manage Symbol Libraries`
+    - From `Project Specific Libraries`
+      - Add Nickname _Active and navigate to `/ProjectLibraries/_Active.lib`
+      - do the same for _Passive
+      - do the same for _Connector
+    - Optionally add any global libs using the `Global Libraries` tab
+  - Click OK to save and exit
 
-### Create or Clone a new Symbol (Component) 
-Create a new symbol from an existing symbol in a different library
+### Footprint Libraries
+- Open Footprint Editor (using the little 6 pin DIP symbol from Schematic toolbar)
+  - Open `Preferences/Manage Footprint Libraries`
+    - From `Project Specific Libraries`
+      - Add Nickname _Active and navigate Library Path to `/ProjectLibraries/_Active.Pretty`
+      - do the same for _Passive
+      - do the same for _Connector
+    - Optionally add any global libs using the `Global Libraries` tab
+
+### Create or Clone a new Symbol 
+To create a new symbol from an existing symbol in a different library
 - Open symbol editor and select an existing symbol in some library
 - Save As into your target library
 - Open the target library and edit the symbol
@@ -48,16 +58,7 @@ Create a new symbol from an existing symbol in a different library
 - If you created a new library you must register the library – Preferences / Component Libraries
 
 ### Create / Copy Footprint
-- Creating a new footprint from an existing footprint in some other library. There is no easy way to do this I have found. This works reasonably well
-  - Open footprint browser and find a starting footprint. Remember the lib and the part name
-  - Open the source library as the active library
-  - Use “Load Footprint From Library”, “List All” and find that same footprint
-  - Change the active library from the source library to your target library.
-  - Edit Properties of the footprint for your name and other relevant info
-    - You may need to change (edit) the name of the component, or placing it in the schematic will find the original (unmodified, wrong) component in the parent library due to the search path finding the original library first
-  - Save the footprint to your library
-  - Now change it and keep saving.
-    - **IMPORTANT** When placing pins in a component use 0.050 grid or you might not be able to wire them up once you place the component onto the schematic (if the grids don’t align).
+Works the same as copying symbols (above), except from the Footprint Editor
 
 ### Archive Footprints
 - Be sure `/ProjectLibrary/_Archive` does not exist or you may have a write error
@@ -73,22 +74,7 @@ Create a new symbol from an existing symbol in a different library
   - Copy in the entire ProjectLibrary directory from the project you want to import. Don't worry about .bak or .bck files
   - If you don't have a previous project use this one, as it has all the libs but a minimum number of components, and has some you will probably want - like resistors, capacitors, fiducials, test points, etc.
 - Open the .sch file to get better access to the library tools (in eeschema)
-- Install Component Libraries
-  - From Eeschama Open /Tools/Library Editor
-  - In `Component library Files` add _Active.lib, then _Passive.lib, then _Connector.lib
-  - If you have global libraries it's a good idea to also register the global component libs at this point 
-  - Close the library editor when done
-- Install Footprint Libraries
-  - From Eeschema (or elsewhere) Open Footprint Editor (Green 6 pin DIP icon with a pencil)
-  - Open Preferences/Footprint Libraries Manager
-  - Select Project Specific Libraries
-  - Select Append With Wizard
-    - Navigate to the footprint libraries (.pretty) in the ProjectLibrary directory
-    - Multi-Select all four libs (including the _Archive lib if it exists)
-    - Select for local project only (not global)
-  - It's also a good idea at this point to register your global footprint libs
-  - Close the footprint editor
-
+- Install Symbol and Footprint Libraries as above.
 
 ## Moving Parts Between Projects
 I found the easiest way to do this is to use the global libs as an exchange. Publish a component or footprint into the global from one project, then pick it up and either use it directly from the global lib, or pull it into the local lib. If you pull, you need to change something - anything - or it will not allow you to save the component. Also, this means both projects need to have the global libraries registered.
