@@ -1,5 +1,5 @@
 This page describes starting a new project. Some assumptions:
-* Kicad 5.x is already installed. Refer to the tutorials if you need help installing
+* Kicad 5.1 is already installed. Refer to the tutorials if you need help installing
 * Github is used for the source code repository, with a local copy of git
 * A pre-existing Kicad project (like this one!) is available to get some starter libraries from
 
@@ -31,7 +31,7 @@ Open Kicad and create a new Kicad project under the github directory
   * If asked, do NOT make a new directory - ignore that warning
 
 ### 3. Copy Initial Libraries
-This step moves initial component and footprint libraries into place but does not yet register them.
+This step moves initial symbol and footprint libraries into place but does not yet register them.
 * Copy in the entire `ProjectLibrary` directory from the source project. This directory should contain the single-underscore libraries such as _active.lib. Don't worry about .bak or .bck files - just get them all.
 * If you don't have a source project you can use this project; it has all the libs but a minimum number of specialized components, and has some you will probably want - like resistors, capacitors, fiducials, test points, etc.
 * [Optional] Copy or create global libraries. [See here for explanation and caveats](Library-Management#global-libraries). If you want to use global libs, copy them from a source to your personal global library directory. You will register them later. In this project these libs can be found in the `/GlobalLibrary` directory.
