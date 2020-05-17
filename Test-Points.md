@@ -25,7 +25,7 @@ There is no native or "right way" to do test points are fiducials, so this is wh
   - Edit Symbol name, Description and Keywords to your liking.
 - Do the same to create TP_Bottom symbol. I use 0.060 pad as the default.
 
-## Test Points in Project Outputs
+### Test Points in Project Outputs
 The way the above is set up, the bottom pads _SHOULD_ show up in the bottom position file, and the the top should not show up in the top file. For some reason, the bottom pads DO show up in the top position file. So this means the P&P setup must edit these out - edit out all pads with refdes TBxxx. 
 
 If you want to prevent the test pads from getting into the position file you must change your bottom pad footprints to Virtual (from Surface Mount), get these into the layout (use Update Footprints), and re-do the position file. Kind of a hassle.
