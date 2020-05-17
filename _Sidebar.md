@@ -4,5 +4,5 @@
 1. [ ] [Library Management](Library-Management)
 1. [ ] [Schematics (eeschema)](Schematics-(eeschema))
 1. [ ] [Layout (pcbnew)](Layout-(pcbnew))
-1. [ ] [Test Points & Fiducials](Test-Points)
+1. [ ] [Test Points & Fiducials](Test-Points-and-Fiducials)
 1. [ ] [Project Outputs](Project-Outputs)
