@@ -69,13 +69,6 @@ Be careful if you reset your annotation if you have already generated a PCB! The
 - It's a good idea to run DRC on the PCB after importing a re-annotated netlist.
 - My convention for DNI (do-not-install) parts is to put DNI in the part value, e.g. '0.01uF DNI' so that these end up as a different line item when the BOM is generated.
 
-### Test Points
-I have not seen a good way to do test points natively, so I made Test_Point components in _Connector.lib and footprints in _connector.pretty (derived from the measurement point footprints). 
-- "TT" parts are defined as top-side test points, and "TB" as bottom side, since I often put test points for the same signal on both layers. This makes the refdes numbering a bit more sane. It also allows the bottom-side footprint to put the part on the bottom by default, saving a layout step. 
-- The top and bottom footprints have the REF** invisible and the Value mapped to the top and bottom silk, respectively. This way you can label the test point in the schematic and have that label appear on the board silks. It also makes these labels persistent through annotation resets - which they are not if you simply rename the TT and TB references manually on the PCB layout.
-- When placing test points in the schematic and setting the Value to the silk you want you must uncheck the Invisible box for some reason. I'm not sure why this doesn't just get set by the properties in the component itself. 
-- When making test point footprints remember to disable solder paste mask (F.Paste or B.Paste) or these will get solder. Leave the F.Mask and B.Mask settings alone (default) so the part gets a hole in the solder mask.
-
 ### Tips
 - I like to set page sizes to B (11" x 17") in Page Settings
 - Within a page it's easy to copy a block to duplicate a circuit. This does not work across pages, nor does copy and paste. You can I duplicate pages by deleting the old target file and making a copy of the source file with the target name - e.g. copy gQuadratic-Motor1.sch to gQuadratic-Motor2.sch. This is best done before annotation. If done after the new page will need to be re-annotated (or the entire schematic).
