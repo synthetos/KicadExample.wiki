@@ -4,11 +4,11 @@ There is no native or "right way" to do test points are fiducials, so this is wh
 - Use the Footprint Editor to create the following test point footprints in _Connector.pretty library
   - TestPoint_SMD_0.040_top
     - 0.040" is the bottom end of the usable size range for test points
-    - You can clone (`save-as`) TestPoint_Pad_D1.0mm from the TestPoint lib as a starting point
-    - Once it's in _Connector, set the pad diameter to 0.040 mils, get rid of the blue silkscreen circle, and shrink the white courtyard circle to about the diameter that the the silkscreen was.
-    - Edit Footprint Properties to not show the Reference, but show the Value in the F.Silkscreen layer. The Value will be the name of the test point in the silkscreen, which make it settable in the schematic, and persistent through multiple layout netlist imports. (If you want the test point reference on the silk, set it here).
+    - Clone (`save-as`) TestPoint_Pad_D1.0mm from the TestPoint lib as a starting point
+    - Once it's in _Connector, set the pad diameter to 0.040 mils, get rid of the blue silkscreen circle, and shrink the white courtyard circle to about the diameter the silkscreen was.
+    - Edit Footprint Properties to not Show the Reference, but Show the Value in the F.Silkscreen layer. The Value will be the name of the test point in the silkscreen, which make it settable in the schematic, and persistent through multiple layout netlist imports. (If you want the test point reference on the silk, set it to Show and silkscreen as well).
     - Set the Footprint name, Description and Keywords accordingly.
-    - Set Fabrication Attributes to Surface Mount if you want the footprint the show up in the Position file, or Virtual if you do not. You want the Surface Mount setting if you intend to export the position to make a test fixture. Top-side test points tend to be Virtual, bottom side are Surface Mount for this reason. Make this one Virtual.  
+    - Leave Fabrication Attributes as Virtual - assuming you do not want the footprint the appear in the Position file, which is used for pick-and-place programming. If you set this to Surface Mount the pad will show up in the Position file, which is useful to export it for test fixture positions. But this is not usually our case for a top-side test point.
   - TestPoint_SMD_0.050_top - Do the same for this mid-sized test point
   - TestPoint_SMD_0.060_top - Do the same for this somewhat larger test point
   - TestPoint_SMD_0.040_bottom
