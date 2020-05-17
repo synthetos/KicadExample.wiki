@@ -31,6 +31,6 @@ The way the above is set up, the bottom pads _SHOULD_ show up in the bottom posi
 If you want to prevent the test pads from getting into the position file you must change your bottom pad footprints to Virtual (from Surface Mount), get these into the layout (use Update Footprints), and re-do the position file. Kind of a hassle.
 
 ## Fiducials
-There is no native fiducial in Kicad (that I know of).
+There was no native fiducial in Kicad 4, but 5.1 has a bunch of them. So some of the following is outdated, but the advice on the copper pour is still relevant:
 - I created a top-side fiducial component and a 0.040" top-side fiducial footprint in the Connector libraries. Place 3 of these in the schematic and the layout. 
 - A fiducial in a copper pour may require an additional pour to clear sufficient space around the fiducial mark (Most copper pours have smaller net clearance than the 0.020" the fiducial needs). Draw a copper plane immediately around the fiducial. It must be at least large enough so it will fill, which is 0.120" for an 0.040" fiducial with an 0.020" clearance ring (i.e. an additional 0.020" around the clearance ring). Set Clearance to 0.020", Minimum Width to 0.001", and Priority 1 higher than the plane it's resting on. Also, setting 32 segments makes a nicer ring.
