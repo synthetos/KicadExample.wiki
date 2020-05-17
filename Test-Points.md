@@ -5,15 +5,16 @@ There is no native or "right way" to do test points are fiducials, so this is wh
   - TestPoint_SMD_0.040_top
     - 0.040" is the bottom end of the usable size range for test points
     - Clone (`save-as`) TestPoint_Pad_D1.0mm from the TestPoint lib as a starting point
-    - Once it's in _Connector, set the pad diameter to 0.040 mils, get rid of the blue silkscreen circle, and shrink the white courtyard circle to about the diameter the silkscreen was.
+    - Once it's in _Connector.lib edit Pad Properties to set the pad diameter to 0.040 mils. Confirm that F.Mask is checked and all others are unchecked (B.Mask if making a bottom-side pad)
+    - Get rid of the blue silkscreen circle, and shrink the white courtyard circle to about the diameter the silkscreen was.
     - Edit Footprint Properties to not Show the Reference, but Show the Value in the F.Silkscreen layer. The Value will be the name of the test point in the silkscreen, which make it settable in the schematic, and persistent through multiple layout netlist imports. (If you want the test point reference on the silk, set it to Show and silkscreen as well).
-    - Be sure  disable solder paste mask is disabled (top side, in this case) (F.Paste in this case, B.Paste if bottom) or these will get solder. Leave the F.Mask (and B.Mask) settings alone (default) so the part gets a hole in the solder mask.
     - Set the Footprint name, Description and Keywords accordingly.
     - Leave Fabrication Attributes as Virtual - assuming you do not want the footprint the appear in the Position file, which is used for pick-and-place programming. If you set this to Surface Mount the pad will show up in the Position file, which is useful to export it for test fixture positions. But this is not usually our case for a top-side test point.
   - TestPoint_SMD_0.050_top - Do the same for this mid-sized test point
   - TestPoint_SMD_0.060_top - Do the same for this somewhat larger test point
   - TestPoint_SMD_0.040_bottom
-    - Do the same as the top-side version, but set the copper layer of the pad to the bottom, set the silk to the bottom, and set the Fabrication Attributes to Surface Mount if you intend to use the position file to export test fixture locations
+    - Do the same as the top-side version, but in Pad Properties set the copper layer of the pad to the bottom and confirm B.Mask.
+    - Set the silk to the bottom, and set the Fabrication Attributes to Surface Mount if you intend to use the position file to export test fixture locations
   - TestPoint_SMD_0.050_bottom - Create this one
   - TestPoint_SMD_0.060_bottom - Create this one
 - At this point you should have 6 test points in _Connector.pretty - 3 top and 3 bottom
@@ -25,4 +26,8 @@ There is no native or "right way" to do test points are fiducials, so this is wh
 - Do the same to create TP_Bottom symbol. I use 0.060 pad as the default.
 
 ## Test Points in Project Outputs
-You may want 
+The way the above is set up, the bottom pads _SHOULD_ show up in the bottom position file, and the the top should not show up in the top file. For some reason, the bottom pads DO show up in the top position file. So this means the P&P setup must edit these out - edit out all pads with refdes TBxxx. 
+
+If you want to prevent the test pads from getting into the position file you must change your bottom pad footprints to Virtual (from Surface Mount), get these into the layout (use Update Footprints), and re-do the position file. Kind of a hassle.
+
+# Fiducials
