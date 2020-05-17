@@ -60,11 +60,6 @@ If you change a footprint in the footprint editor, re-generate the netlist, then
   - Do a DRC afterwards to clean up any traces you collided with
   - **NOTE: From this point on you must Keep Extra Footprints when importing a netlist or you will lose all the vias - connected or not**
 
-### Fiducials
-There is no native fiducial in Kicad (that I know of).
-- I created a top-side fiducial component and a 0.040" top-side fiducial footprint in the Connector libraries. Place 3 of these in the schematic and the layout. 
-- A fiducial in a copper pour may require an additional pour to clear sufficient space around the fiducial mark (Most copper pours have smaller net clearance than the 0.020" the fiducial needs). Draw a copper plane immediately around the fiducial. It must be at least large enough so it will fill, which is 0.120" for an 0.040" fiducial with an 0.020" clearance ring (i.e. an additional 0.020" around the clearance ring). Set Clearance to 0.020", Minimum Width to 0.001", and Priority 1 higher than the plane it's resting on. Also, setting 32 segments makes a nicer ring.
-
 ### Design Rule Checks
 Common issues that can occur during design rule checks
 - Adjacent copper planes cannot be closer than the global clearance value (which I set to 0.007"). Laying out copper planes on 0.010 grid meets this constraint (beware of diagonals).
