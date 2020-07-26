@@ -60,6 +60,7 @@ To generate Gerbers and Drill File:
   - Plot Footprint Values - ON (to capture test point values)
   - Plot Footprint References - OFF
   - Exclude PCB edge layer from other layers - ON
+  - Exclude pads from silkscreen - ON
 - Generate and review outputs
   - Browse to `ProjectOutputs` directory in top of dialog box (accept relative path)
   - Hit `Plot`
