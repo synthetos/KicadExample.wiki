@@ -18,8 +18,24 @@ Some useful tutorials:
 - [x] Update /File/Page Settings with current date and confirm it's the correct revision (do this for both the schematics and the layout files) 
 - [x] Run DRC one last time (this also ensures all copper planes are filled)
 - [x] Close and save all files (schematic, layout, any of the editors or helpers, Excel sheets, part data sheets or other related files). Collect all Kicad windows back to the main screen before closing (and committing).
-- [x] [Gather windows](KicadExample/wiki#multi-screen-window-management-is-broken) and do a semi-final git commit to make sure Github work area is clean
+- [x] If you are running Kicad on multiple screens [gather windows](KicadExample/wiki#multi-screen-window-management-is-broken). Otherwise anyone (or you!) opening this commit later may have problems with the windows being "lost'. If you are only using Kicad on a single screen this is not necessary.
+  - Open Schematic file 
+    - Resize and move main schematic window to main screen
+    - Click on `Assign PCB Footprints to Schematic Symbols` button and do the same for its window
+    - Do `/Tools/Symbol Library Editor`
+    - Save and close
+  - Open Layout and do the same for:
+    - Main layout window
+    - Board Setup (button)
+    - Footprint Editor (button)
+    - Footprint Library Browser (button)
+    - DRC Control (the little bug button)
+    - Save and close
+- [x] Make sure all Kicad files are closed, including the main project file. 
+  - Do a semi-final git commit.
 - [x] Re-open the schematic and layout files to continue
+
+
 
 ### PDF files
 These are placed in the `ProjectOutputs` directory, or in the ProjectOtherFiles if you don;t want to send these to fab. (my conventions)<br>
@@ -68,7 +84,6 @@ To generate Gerbers and Drill File:
   - Hit `Generate Drill File` (or alternately `Open File / Fabrication Outputs / Drill File` from the main tab bar)
   - Default options should be OK - But suppress leading zeroes
   - Hit Drill File
-- Use Gerber Viewer in project window to review (the one with the magnifying glass)
 - Generate Pick and Place position file (pos)
   - Select `File/Fabrication Outputs`
   - Select `Footprint Position (.pos) File`
@@ -90,3 +105,11 @@ To generate Gerbers and Drill File:
      - This was such a pain that I wrote BOM-cleaner.py to pre-process the BOM for import to Excel (requires Python 3). The cooked output can be opened in Excel as a CSV, and the component refdes's have all been sorted properly (a major pain otherwise). You will need to change the filenames at the top of the script to work with your setup and project files. 
      - Note that some identical components may end up on different BOM lines if the Values had any differences. For example, C4 and C14 (0402 0.01u**F**) is a different BOM line than C5, C9, C36, C41, 0402 0.01u**f** caps. Careful.
      - Note that line items are not sorted in any useful way.
+
+### Finishing Up
+- Review the Gerbers for sanity (Gerber Viewer is found in main in project window - Single Click!)
+  - This program is quirky - It runs very slowly - scroll wheel scaling is sluggish.
+  - You can open all the layers (multi-select), but it takes a long time before they are read in
+- Save and close any open Kicad files
+- Do the final commit
+- Tag the commit with the revision - e.g. `revH.v01.Fab`
