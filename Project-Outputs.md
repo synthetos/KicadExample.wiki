@@ -37,7 +37,7 @@ Some useful tutorials:
     - DRC Control (the little bug button)
     - Save and close
 - [x] Make sure all Kicad files are closed, including the main project file. 
-  - Do a semi-final git commit
+  - Do a semi-final git commit - this is just the design, not the output files yet
 - [x] Re-open the schematic and layout files to continue
 
 
