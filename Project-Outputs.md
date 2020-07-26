@@ -37,7 +37,7 @@ These are placed in the `ProjectOutputs` directory, or in the ProjectOtherFiles 
   - Page Options - Set to US Letter, Format for any printer
 - Check the PDFs before committing
 
-### Gerbers and Drill File
+### Fabrication Files  Gerbers, Drill and Position Files
 These are placed in the `ProjectOutputs` directory (my convention). <br>
 _Tip: If you are making a revision of an existing project you can delete all gerber, drill & pnp files (.gbr, .drl, .pos) in ProjectOutputs to ensure old files with different names don't make it into the current revision. (You can always get them back using git)._
 
@@ -76,14 +76,14 @@ To generate Gerbers and Drill File:
     - CSV
     - Inches
     - Single file for board
-  - Hit `OK`. It will silently create a PROJECTNAME-all-pos.scsv file
+  - Hit `OK`. It will silently create a PROJECTNAME-all-pos.csv file
   - Hit `Close` to exit
 
-### BOM and PNP
+### BOM
 - BOM
   - Select `File/Fabrication Outputs/BOM`
-  - Navigate to `ProjectOutputs`
-  - Use the default name (e.g. `gQuadratic.csv`) so it can be used as input to the BOM-cleaner Python script
+  - Navigate to `ProjectPtherFIles`
+  - Use the default name (e.g. `PROJECTNAME-BOM.csv`)
   - Hit `SAVE`
   - Notes:
      - If you use the raw Kicad BOM output, `filename.csv` actually uses semicolons as delimiters, so it must be IMPORTed into Excel as a text file. Also, the refdes's are in some random order.
