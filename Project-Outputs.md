@@ -114,7 +114,7 @@ To generate Gerbers and Drill File:
 ### Finishing Up
 - Review the Gerbers for sanity (Gerber Viewer is found in main in project window - Single Click!)
   - This program is quirky - It runs very slowly - scroll wheel scaling is sluggish.
-  - You can open all the layers (multi-select), but it takes a long time before they are read in
+  - Open the top copper layer. You can open all the layers (multi-select), but it takes a long time before they are read in
 - Save and close any open Kicad files
 - Do the final commit
 - Tag the commit with the revision - e.g. `revH.v01.Fab`
