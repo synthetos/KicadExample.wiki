@@ -113,3 +113,4 @@ To generate Gerbers and Drill File:
 - Save and close any open Kicad files
 - Do the final commit
 - Tag the commit with the revision - e.g. `revH.v01.Fab`
+- Push the commit and tag to Origin
