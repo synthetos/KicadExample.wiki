@@ -20,19 +20,24 @@ Some useful tutorials:
 - [x] Close and save all files (schematic, layout, any of the editors or helpers, Excel sheets, part data sheets or other related files). Collect all Kicad windows back to the main screen before closing (and committing).
 - [x] If you are running Kicad on multiple screens [gather windows](KicadExample/wiki#multi-screen-window-management-is-broken). Otherwise anyone (or you!) opening this commit later may have problems with the windows being "lost'. If you are only using Kicad on a single screen this is not necessary.
   - Open Schematic file 
-    - Resize and move main schematic window to main screen
-    - Click on `Assign PCB Footprints to Schematic Symbols` button and do the same for its window
-    - Do `/Tools/Symbol Library Editor`
+    - Resize and move main schematic window to main screen - check the following buttons:
+    - Page Settings (button)
+    - Symbol Editor (button)
+    - Symbol Library Browser (button)
+    - Footprint Editor (button)
+    - Annotate Schemantic (button)
+    - Assign Footprints (button)
+    - Netlist (button)
+    - Any other buttons you may have used
     - Save and close
   - Open Layout and do the same for:
-    - Main layout window
+    - Main layout window - and the buttons:
     - Board Setup (button)
-    - Footprint Editor (button)
-    - Footprint Library Browser (button)
+    - Netlist (button)
     - DRC Control (the little bug button)
     - Save and close
 - [x] Make sure all Kicad files are closed, including the main project file. 
-  - Do a semi-final git commit.
+  - Do a semi-final git commit
 - [x] Re-open the schematic and layout files to continue
 
 
