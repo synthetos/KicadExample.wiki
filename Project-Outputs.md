@@ -69,6 +69,15 @@ To generate Gerbers and Drill File:
   - Default options should be OK - But suppress leading zeroes
   - Hit Drill File
 - Use Gerber Viewer in project window to review (the one with the magnifying glass)
+- Generate Pick and Place position file (pos)
+  - Select `File/Fabrication Outputs`
+  - Select `Footprint Position (.pos) File`
+    - Output directory: ProjectOutputs/
+    - CSV
+    - Inches
+    - Single file for board
+  - Hit `OK`. It will silently create a PROJECTNAME-all-pos.scsv file
+  - Hit `Close` to exit
 
 ### BOM and PNP
 - BOM
@@ -81,8 +90,3 @@ To generate Gerbers and Drill File:
      - This was such a pain that I wrote BOM-cleaner.py to pre-process the BOM for import to Excel (requires Python 3). The cooked output can be opened in Excel as a CSV, and the component refdes's have all been sorted properly (a major pain otherwise). You will need to change the filenames at the top of the script to work with your setup and project files. 
      - Note that some identical components may end up on different BOM lines if the Values had any differences. For example, C4 and C14 (0402 0.01u**F**) is a different BOM line than C5, C9, C36, C41, 0402 0.01u**f** caps. Careful.
      - Note that line items are not sorted in any useful way.
-- PNP file
-  - Select `File/Fabrication Outputs`
-  - Select `Footprint Position (.pos) File`
-  - Hit `OK`. It will silently create a gQuadratic-top.pos file
-  - Hit `Cancel` to exit
