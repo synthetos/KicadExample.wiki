@@ -26,7 +26,6 @@ These are placed in the `ProjectOutputs` directory, or in the ProjectOtherFiles 
 - Naming conventions
    - PROJECTNAME_revA_schematics.pdf
    - PROJECTNAME_revA_layout.pdf
-   - PROJECTNAME_revA_layout_top.pdf
 - Print the schematic as a PDF and name the file with the appropriate revision. You may need to set that page size from A4 to US letter.
 - Print the layout file as a PDF:
   - Print all copper layers, paste, silk, mask and edge
@@ -36,7 +35,6 @@ These are placed in the `ProjectOutputs` directory, or in the ProjectOtherFiles 
     - Real drill
     - 1 page per layer
   - Page Options - Set to US Letter, Format for any printer
-- Print a 'top' file with just the front copper and front silk using 'Single Page'
 - Check the PDFs before committing
 
 ### Gerbers and Drill File
