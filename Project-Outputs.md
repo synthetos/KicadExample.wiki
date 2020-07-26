@@ -44,9 +44,10 @@ _Tip: If you are making a revision of an existing project you can delete all ger
 To generate Gerbers and Drill File:
 - Make sure the layout has copper planes filled (B)
 - In Kicad 5.1 use the Board Setup button located in the next leftmost button in the top toolbar (used to be `Dimensions/Pads Mask Clearance`). Select `Design Rules/Solder Mask / Paste`.  Set or confirm the following values
-  - Solder mask clearance 0.003 inches
-  - Solder mask min width 0.001 inches
-  - Solder paste clearance -0.001 inches
+  - Solder mask clearance 3 mils
+  - Solder mask min width 1 mils
+  - Solder paste clearance -1 mils
+  - Solder paste ration clearnace 0.0000000 %
 - Use the `File/Plot` menu item to export gerbers
 - Set `Output Directory` to ProjectOutputs/ (or create it first and set it). Can use relative path.
 - Select layers - these may be set correctly by default:
